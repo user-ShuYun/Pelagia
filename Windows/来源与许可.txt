@@ -1,0 +1,559 @@
+﻿深澜 · PELAGIA    |    来源与许可
+
+本作以虚构海域为背景。程序生成的海床、洋流、场景布局、考察目标和游戏音频
+与下列开放素材共同组成游戏。模型按水下呈现需要进行减面、重建、重新设色、
+动画绑定或材质处理。机构和作者名称仅用于标明出处。
+
+引擎和运行环境
+Godot Engine 4.5.1  ·  https://godotengine.org/license/
+引擎的 MIT 许可及随附组件授权见 Godot-license.txt 和 Godot-third-party.txt。
+界面调用系统已安装的字体。发行文件未附带 Windows 系统字体。
+
+公共领域素材
+CC0 1.0 Universal  ·  https://creativecommons.org/publicdomain/zero/1.0/
+完整声明见 https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+地表、岩石和沉船材料
+Poly Haven  ·  https://polyhaven.com/license
+https://polyhaven.com/a/boulder_01
+https://polyhaven.com/a/coast_land_rocks_02
+https://polyhaven.com/a/coast_rocks_05
+https://polyhaven.com/a/coast_sand_03
+https://polyhaven.com/a/coastal_cliff_01
+https://polyhaven.com/a/coral_ground_02
+https://polyhaven.com/a/metal_plate_02
+https://polyhaven.com/a/sand_02
+https://polyhaven.com/a/seaside_rock
+https://polyhaven.com/a/weathered_planks
+
+珊瑚扫描标本    ·    27 件
+Smithsonian Institution Open Access  ·  https://3d.si.edu/corals/
+开放模型集合 https://huggingface.co/datasets/rxr1/smithsonian-3d-glb
+以下为原始数据集名称和文件路径，保留原始标签。
+
+Acropora cervicornis
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-cervicornis-detail-view-673b3269/acropora-cervicornis-detail-view-673b3269.glb
+Acropora digitifera
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-digitifera-detail-view-bfcdeb60/acropora-digitifera-detail-view-bfcdeb60.glb
+Acropora mangarevensis
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-mangarevensis-193dd6e2/acropora-mangarevensis-193dd6e2.glb
+Acropora palmata
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-palmata-6fd30c79/acropora-palmata-6fd30c79.glb
+Acropora prolifera
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-prolifera-0124ceca/acropora-prolifera-0124ceca.glb
+Acropora secale
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-secale-cb2e1f4d/acropora-secale-cb2e1f4d.glb
+Acropora valenciennesi
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/acropora-valenciennesi-ce579ce4/acropora-valenciennesi-ce579ce4.glb
+Corallium bathyrubrum
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/corallium-bathyrubrum-66d91d50/corallium-bathyrubrum-66d91d50.glb
+Corallium konojoi
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/corallium-konojoi-76491916/corallium-konojoi-76491916.glb
+Fungia discus
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/fungia-discus-4f755f73/fungia-discus-4f755f73.glb
+Lobophyllia wellsi
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/lobophyllia-wellsi-1b636045/lobophyllia-wellsi-1b636045.glb
+Millepora alcicornis
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/millepora-alcicornis-92c491e7/millepora-alcicornis-92c491e7.glb
+Montipora bernardi subglabra
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/montipora-bernardi-subglabra-6279d594/montipora-bernardi-subglabra-6279d594.glb
+Montipora danae
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/montipora-danae-detail-view-9856df87/montipora-danae-detail-view-9856df87.glb
+Montipora hoffmeisteri
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/montipora-hoffmeisteri-195ed819/montipora-hoffmeisteri-195ed819.glb
+Montipora rigida
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/montipora-rigida-335ec73b/montipora-rigida-335ec73b.glb
+Pocillopora damicornis
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/pocillopora-damicornis-3310773f/pocillopora-damicornis-3310773f.glb
+Pocillopora frondosa
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/pocillopora-frondosa-4daf389a/pocillopora-frondosa-4daf389a.glb
+Pocillopora meandrina
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/pocillopora-meandrina-16d816f9/pocillopora-meandrina-16d816f9.glb
+Pocillopora woodjonesi
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/pocillopora-woodjonesi-bdbb35d3/pocillopora-woodjonesi-bdbb35d3.glb
+Porites australiensis
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/porites-australiensis-91323a9d/porites-australiensis-91323a9d.glb
+Porites compressa clavus
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/porites-compressa-clavus-585af949/porites-compressa-clavus-585af949.glb
+Porites cylindrica
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/porites-cylindrica-1bc97e79/porites-cylindrica-1bc97e79.glb
+Porites lichen
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/porites-lichen-5cefaa5e/porites-lichen-5cefaa5e.glb
+Porites lobata
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/porites-lobata-010228bb/porites-lobata-010228bb.glb
+Seriatopora hystrix
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/seriatopora-hystrix-4313ff92/seriatopora-hystrix-4313ff92.glb
+Tubipora musica
+    Smithsonian Institution, NMNH - Invertebrate Zoology Dept.
+    engine/tubipora-musica-6efd0a97/tubipora-musica-6efd0a97.glb
+
+鱼类模型    ·    96 项
+Fish Kit  ·  @nachat_dayo  ·  https://cda-social.github.io/aquarium/models-gallery.html
+随附原始许可 Fish-Kit-license.txt。列出游戏编号、显示名称和原始模型文件。
+
+001    眼斑双锯鱼    Ocellaris clownfish    fish/v2/kakurekumanomi.glb
+002    蓝倒吊    Palette surgeonfish    fish/v2/nanyouhagi.glb
+003    黄高鳍刺尾鱼    Yellow tang    fish/v2/kiirohagi.glb
+004    皇帝神仙鱼    Emperor angelfish    fish/v2/tatejima.glb
+005    丝蝴蝶鱼    Threadfin butterflyfish    fish/v2/togecho.glb
+006    桃红花鮨    Peach fairy basslet    fish/v2/akanehanagoi.glb
+007    蓝雀鲷    Sapphire devil damselfish    fish/v2/rurisuzume.glb
+008    青绿光鳃雀鲷    Blue green chromis    fish/v2/debasuzume.glb
+009    长吻蝶鱼    Forcepsfish    fish/v2/fueyakko.glb
+010    双色刺尻鱼    Bicolor angelfish    fish/v2/somewake.glb
+011    苏眉鱼    Humphead wrasse    fish/v2/napoleon.glb
+012    火焰虾虎鱼    Fire goby    fish/v2/hatatate.glb
+013    裂唇鱼    Bluestreak cleaner wrasse    fish/v2/honsomewake.glb
+014    麒麟鱼    Mandarinfish    fish/v2/mandarin.glb
+015    小丑鳞鲀    Clown triggerfish    fish/v2/mongara.glb
+016    皇家拟雀鲷    Royal gramma    fish/v2/royalgramma.glb
+021    长鳍燕鱼    Longfin batfish    fish/v2/tsubameuo.glb
+022    蓑鲉    Lionfish    fish/v2/minokasago.glb
+025    长刺鲀    Long-spine porcupinefish    fish/v2/harisenbon.glb
+026    斑点花园鳗    Spotted garden eel    fish/v2/chinanago.glb
+027    橙带花园鳗    Splendid garden eel    fish/v2/nishikianago.glb
+028    冠海马    Crowned seahorse    fish/v2/tatsunootoshigo.glb
+029    线纹鳗鲇    Striped eel catfish    fish/v2/gonzui.glb
+030    日本鱚    Japanese whiting    fish/v2/shirogisu.glb
+031    黄鳍刺虾虎鱼    Yellowfin goby    fish/v2/mahaze.glb
+032    草河鲀    Grass puffer    fish/v2/kusafugu.glb
+033    细刺鱼    Stripey    fish/v2/kagokakidai.glb
+034    丝背细鳞鲀    Thread-sail filefish    fish/v2/kawahagi.glb
+035    鲻鱼    Flathead grey mullet    fish/v2/bora.glb
+036    日本鱵    Japanese halfbeak    fish/v2/sayori.glb
+037    银带圆鲱    Silver-stripe round herring    fish/v2/kibinago.glb
+038    牛尾鱼    Flathead    fish/magochi.glb
+039    牙鲆    Japanese flounder    fish/v2/hirame.glb
+040    金线鱼    Golden threadfin bream    fish/v2/itoyori.glb
+041    竺鲷    Half-lined cardinalfish    fish/v2/nenbutsu.glb
+042    褐篮子鱼    Mottled spinefoot    fish/v2/aigo.glb
+043    九带拟隆头鱼    Multicolorfin rainbowfish wrasse    fish/v2/kyusen.glb
+044    日本鹦嘴鱼    Japanese parrotfish    fish/v2/budai.glb
+045    日本鳗鲡    Japanese eel    fish/v2/unagi.glb
+047    赤石斑鱼    Blacktip grouper    fish/v2/akahata.glb
+048    赤点石斑鱼    Red-spotted grouper    fish/v2/kijihata.glb
+049    褐石斑鱼    Longtooth grouper    fish/v2/kue.glb
+050    七带石斑鱼    Sevenband grouper    fish/v2/mahata.glb
+052    日本裸胸鳝    Japanese moray eel    fish/v2/utsubo.glb
+053    斑石鲷    Spotted knifejaw    fish/v2/ishigakidai.glb
+054    条石鲷    Barred knifejaw    fish/v2/ishidai.glb
+055    星点笛鲷    Star Snapper    fish/shibudai.glb
+057    鸡鱼    Chicken Grunt    fish/isaki.glb
+058    长尾舵鱼    Largescale Blackfish    fish/onagagure.glb
+059    斑鱾    Opaleye    fish/kuchibuto.glb
+063    真鲷    Red Sea Bream    fish/madai.glb
+064    黑鲷    Black Sea Bream    fish/kurodai.glb
+065    日本竹荚鱼    Horse Mackerel    fish/v2/aji.glb
+066    褐菖鲉    Scorpionfish    fish/kasago.glb
+067    眼张鱼    Rockfish    fish/mebaru.glb
+068    海鲂    John Dory    fish/v2/matoudai.glb
+069    马面鲀    Black scraper    fish/v2/umazurahagi.glb
+070    虎河鲀    Tiger puffer    fish/v2/torafugu.glb
+071    花鲈    Seabass    fish/v2/suzuki.glb
+072    眶雀鲷    Pearl-spot chromis    fish/v2/suzumedai.glb
+073    绿鳍鱼    Red gurnard    fish/v2/houbou.glb
+074    星康吉鳗    Whitespotted conger    fish/v2/maanago.glb
+075    带鱼    Cutlassfish    fish/tachiuo.glb
+076    方头鱼    Red tilefish    fish/v2/amadai.glb
+077    日本魣    Barracuda    fish/kamasu.glb
+078    白姑鱼    White croaker    fish/v2/shiroguchi.glb
+079    银鲳鱼    Japanese silver pomfret    fish/v2/managatsuo.glb
+080    斑鰶    Dotted gizzard shad    fish/v2/konoshiro.glb
+083    大泷六线鱼    Fat greenling    fish/v2/ainame.glb
+084    远东多线鱼    Arabesque greenling    fish/v2/hokke.glb
+085    太平洋鲱    Pacific herring    fish/v2/nishin.glb
+086    日本鲭    Mackerel    fish/saba.glb
+087    蓝点马鲛    Spanish Mackerel    fish/sawara.glb
+088    鰤鱼    Yellowtail    fish/buri.glb
+089    黄条鰤    Kingfish    fish/hiramasa.glb
+090    大麻哈鱼    Chum salmon    fish/v2/shirozake.glb
+091    黄线狭鳕    Alaska pollock    fish/v2/suketoudara.glb
+092    太平洋鳕    Pacific cod    fish/v2/madara.glb
+093    柳叶鱼    Shishamo smelt    fish/v2/shishamo.glb
+094    日本叉牙鱼    Japanese sandfish    fish/v2/hatahata.glb
+095    星突江鲽    Marbled flounder    fish/v2/makogarei.glb
+096    玉筋鱼    Japanese sand lance    fish/v2/ikanago.glb
+097    亚洲羊头濑鱼    Asian sheepshead wrasse    fish/v2/kobudai.glb
+109    黄鳍金枪鱼    Yellowfin Tuna    fish/kihada.glb
+110    太平洋蓝鳍金枪鱼    Pacific bluefin tuna    fish/v2/kuromaguro.glb
+111    鲣鱼    Skipjack tuna    fish/v2/katsuo.glb
+112    鲯鳅    Common dolphinfish    fish/v2/shiira.glb
+113    高体鰤    Greater amberjack    fish/v2/kanpachi.glb
+114    黄带拟鲹    White trevally    fish/v2/shimaaji.glb
+115    日本鳀    Anchovy    fish/v2/katakuchi.glb
+116    远东拟沙丁鱼    Japanese Sardine    fish/v2/maiwashi.glb
+117    圆腹鲱    Round herring    fish/v2/urumeiwashi.glb
+118    秋刀鱼    Pacific saury    fish/v2/sanma.glb
+132    金眼鲷    Splendid alfonsino    fish/v2/kinmedai.glb
+133    赤鯥    Blackthroat Seaperch    fish/v2/nodoguro.glb
+134    黑鯥    Japanese Bluefish    fish/v2/kuromutsu.glb
+
+鱼类模型    ·    51 项
+World Fish GLB  ·  CodePawl / rxr1  ·  fish-kit method by @nachat_dayo
+https://huggingface.co/datasets/rxr1/world-fish-glb
+随附原始许可 World-Fish-license.txt。
+
+017    四线笛鲷    Common bluestripe snapper    engine/lutjanus_kasmira/lutjanus_kasmira.glb
+018    甲尻鱼    Regal angelfish    engine/pygoplites_diacanthus/pygoplites_diacanthus.glb
+019    镰鱼    Moorish idol    engine/zanclus_cornutus/zanclus_cornutus.glb
+020    蓝纹炮弹鱼    Red-toothed triggerfish    engine/odonus_niger/odonus_niger.glb
+023    白点叉鼻鲀    White-spotted puffer    engine/arothron_hispidus/arothron_hispidus.glb
+024    黄箱鲀    Yellow boxfish    engine/ostracion_cubicum/ostracion_cubicum.glb
+046    大理石电鳐    Marbled electric ray    engine/torpedo_marmorata/torpedo_marmorata.glb
+051    龙胆石斑鱼    Giant grouper    engine/epinephelus_lanceolatus/epinephelus_lanceolatus.glb
+056    翅蓑鲉    Red lionfish    engine/pterois_volitans/pterois_volitans.glb
+060    杰克逊港虎鲨    Port Jackson shark    engine/heterodontus_portusjacksoni/heterodontus_portusjacksoni.glb
+061    浪人鲹    Giant trevally    engine/caranx_ignobilis/caranx_ignobilis.glb
+062    大魣    Great barracuda    engine/sphyraena_barracuda/sphyraena_barracuda.glb
+081    金头鲷    Gilthead seabream    engine/sparus_aurata/sparus_aurata.glb
+082    棘背鳐    Thornback ray    engine/raja_clavata/raja_clavata.glb
+098    欧洲海鲈    European seabass    engine/dicentrarchus_labrax/dicentrarchus_labrax.glb
+099    大西洋鲱    Atlantic herring    engine/clupea_harengus/clupea_harengus.glb
+100    大西洋鳕    Atlantic cod    engine/gadus_morhua/gadus_morhua.glb
+101    大西洋狼鱼    Atlantic wolffish    engine/anarhichas_lupus/anarhichas_lupus.glb
+102    挪威红鱼    Golden redfish    engine/sebastes_norvegicus/sebastes_norvegicus.glb
+103    大西洋庸鲽    Atlantic halibut    engine/hippoglossus_hippoglossus/hippoglossus_hippoglossus.glb
+104    大菱鲆    Turbot    engine/scophthalmus_maximus/scophthalmus_maximus.glb
+105    欧洲鮟鱇    Angler    engine/lophius_piscatorius/lophius_piscatorius.glb
+108    翻车鱼    Ocean sunfish    engine/mola_mola/mola_mola.glb
+119    欧洲沙丁鱼    European pilchard    engine/sardina_pilchardus/sardina_pilchardus.glb
+120    大西洋鲭    Atlantic mackerel    engine/scomber_scombrus/scomber_scombrus.glb
+121    远洋飞鱼    Tropical two-wing flyingfish    engine/exocoetus_volitans/exocoetus_volitans.glb
+122    旗鱼    Indo-Pacific sailfish    engine/istiophorus_platypterus/istiophorus_platypterus.glb
+123    蓝枪鱼    Blue marlin    engine/makaira_nigricans/makaira_nigricans.glb
+124    剑鱼    Swordfish    engine/xiphias_gladius/xiphias_gladius.glb
+125    军曹鱼    Cobia    engine/rachycentron_canadum/rachycentron_canadum.glb
+126    月鱼    Opah    engine/lampris_guttatus/lampris_guttatus.glb
+131    星鲨    Smooth-hound    engine/mustelus_mustelus/mustelus_mustelus.glb
+135    红金眼鲷    Alfonsino    engine/beryx_decadactylus/beryx_decadactylus.glb
+136    帆蜥鱼    Long snouted lancetfish    engine/alepisaurus_ferox/alepisaurus_ferox.glb
+137    银鲛    Rabbit fish    engine/chimaera_monstrosa/chimaera_monstrosa.glb
+138    西印度洋矛尾鱼    Coelacanth    engine/latimeria_chalumnae/latimeria_chalumnae.glb
+139    欧氏尖吻鲨    Goblin shark    engine/mitsukurina_owstoni/mitsukurina_owstoni.glb
+140    皇带鱼    King of herrings    engine/regalecus_glesne/regalecus_glesne.glb
+141    点灯笼鱼    Spotted lanternfish    engine/myctophum_punctatum/myctophum_punctatum.glb
+142    小口后肛鱼    Barreleye    engine/macropinna_microstoma/macropinna_microstoma.glb
+143    透明管眼鱼    Barrel-eye    engine/opisthoproctus_soleatus/opisthoproctus_soleatus.glb
+144    棘银斧鱼    Lovely hatchetfish    engine/argyropelecus_aculeatus/argyropelecus_aculeatus.glb
+145    大西洋胸棘鲷    Orange roughy    engine/hoplostethus_atlanticus/hoplostethus_atlanticus.glb
+146    水滴鱼    Smooth-head blobfish    engine/psychrolutes_marcidus/psychrolutes_marcidus.glb
+147    深渊鼬鳚    Galathea cuskeel    engine/abyssobrotula_galatheae/abyssobrotula_galatheae.glb
+148    角高体金眼鲷    Common fangtooth    engine/anoplogaster_cornuta/anoplogaster_cornuta.glb
+149    三脚架鱼    Tripodfish    engine/bathypterois_grallator/bathypterois_grallator.glb
+150    深海鼠尾鳕    Abyssal grenadier    engine/coryphaenoides_armatus/coryphaenoides_armatus.glb
+151    格陵兰圆梦鮟鱇    Atlantic footballfish    engine/himantolophus_groenlandicus/himantolophus_groenlandicus.glb
+152    默氏深海鱼    Grideye fish    engine/ipnops_murrayi/ipnops_murrayi.glb
+153    黑柔骨鱼    Stoplight loosejaw    engine/malacosteus_niger/malacosteus_niger.glb
+
+游戏项目制作的生物模型    ·    253 项
+根据各类生物轮廓、泳姿和花纹编写参数化几何、表面绘制与动画程序。
+这些项目不属于上方列出的开放模型包。
+
+106    鲸鲨    Whale shark
+107    远洋蝠鲼    Oceanic manta ray
+127    无沟双髻鲨    Great hammerhead
+128    鼬鲨    Tiger shark
+129    大白鲨    Great white shark
+130    大青鲨    Blue shark
+154    远洋白鳍鲨    Oceanic whitetip shark
+155    乌翅真鲨    Blacktip reef shark
+156    柠檬鲨    Lemon shark
+157    黑尾真鲨    Grey reef shark
+158    尖吻鲭鲨    Shortfin mako shark
+159    白鳍鲨    Whitetip reef shark
+160    豹纹鲨    Zebra shark
+161    护士鲨    Nurse shark
+162    斑点鹰鲼    Spotted eagle ray
+163    蓝斑条尾魟    Bluespotted ribbontail ray
+164    礁蝠鲼    Reef manta ray
+165    座头鲸    Humpback whale
+166    虎鲸    Orca
+167    宽吻海豚    Common bottlenose dolphin
+168    短吻真海豚    Short-beaked common dolphin
+169    热带斑海豚    Pantropical spotted dolphin
+170    蓝鲸    Blue whale
+171    太平洋斑纹海豚    Pacific white-sided dolphin
+172    绿海龟    Green sea turtle
+173    玳瑁    Hawksbill sea turtle
+174    蠵龟    Loggerhead sea turtle
+175    棱皮龟    Leatherback sea turtle
+176    海月水母    Moon jelly
+177    太平洋海荨麻水母    Pacific sea nettle
+178    维多利亚多管水母    Crystal jelly
+179    蛋黄水母    Egg-yolk jelly
+180    冠水母    Crown jelly
+181    巨型幽灵水母    Giant phantom jelly
+182    大红水母    Big red jelly
+183    粉蓝刺尾鱼    Powderblue surgeonfish
+184    纵带刺尾鱼    Lined surgeonfish
+185    横带刺尾鱼    Convict surgeonfish
+186    橙斑刺尾鱼    Orangeblotch surgeonfish
+187    阿基里斯刺尾鱼    Achilles tang
+188    日本刺尾鱼    Japanese surgeonfish
+189    骑士刺尾鱼    Sohal surgeonfish
+190    大西洋蓝吊    Atlantic blue tang
+191    紫高鳍刺尾鱼    Purple tang
+192    高鳍刺尾鱼    Sailfin tang
+193    红海帆鳍吊    Desjardin's sailfin tang
+194    颊吻鼻鱼    Orangespine unicornfish
+195    月眉蝶鱼    Raccoon butterflyfish
+196    华丽蝶鱼    Ornate butterflyfish
+197    月斑蝶鱼    Redfin butterflyfish
+198    克氏蝶鱼    Klein's butterflyfish
+199    鞍斑蝶鱼    Saddle butterflyfish
+200    漂泊蝶鱼    Vagabond butterflyfish
+201    黑背蝶鱼    Blackback butterflyfish
+202    黄金蝶鱼    Golden butterflyfish
+203    角蝶鱼    Chevron butterflyfish
+204    四眼蝶鱼    Foureye butterflyfish
+205    铜带蝶鱼    Copperband butterflyfish
+206    长鳍马夫鱼    Pennant coralfish
+207    火焰刺尻鱼    Flame angelfish
+208    双棘刺尻鱼    Coral beauty
+209    黄化刺尻鱼    Lemonpeel angelfish
+210    锈色刺尻鱼    Rusty angelfish
+211    蓝背刺尻鱼    Cherubfish
+212    蓝面盖刺鱼    Blueface angelfish
+213    蓝带盖刺鱼    Majestic angelfish
+214    半环盖刺鱼    Koran angelfish
+215    法国神仙鱼    French angelfish
+216    蓝环盖刺鱼    Bluering angelfish
+217    皇后神仙鱼    Queen angelfish
+218    三点阿波鱼    Threespot angelfish
+219    克氏双锯鱼    Clark's anemonefish
+220    番茄小丑鱼    Tomato clownfish
+221    鞍斑双锯鱼    Saddleback anemonefish
+222    黑鳍双锯鱼    Cinnamon anemonefish
+223    粉红双锯鱼    Pink skunk clownfish
+224    橙色双锯鱼    Orange skunk clownfish
+225    二带双锯鱼    Twoband anemonefish
+226    塞氏双锯鱼    Sebae anemonefish
+227    颊棘双锯鱼    Maroon clownfish
+228    海葵双锯鱼    Orange clownfish
+229    三带宅泥鱼    Humbug damselfish
+230    黑尾宅泥鱼    Fourstripe damselfish
+231    三点宅泥鱼    Threespot dascyllus
+232    肉色宅泥鱼    Cloudy damselfish
+233    黄尾蓝雀鲷    Yellowtail damselfish
+234    半蓝雀鲷    Azure damselfish
+235    斐济蓝雀鲷    Fiji blue devil
+236    蓝光鳃雀鲷    Blue chromis
+237    印太豆娘鱼    Indo-Pacific sergeant
+238    六带豆娘鱼    Scissortail sergeant
+239    六线拟唇鱼    Sixline wrasse
+240    八线拟唇鱼    Eightline wrasse
+241    黄金海猪鱼    Canary wrasse
+242    黑尾海猪鱼    Tailspot wrasse
+243    圣诞海猪鱼    Christmas wrasse
+244    新月锦鱼    Moon wrasse
+245    蓝头锦鱼    Bluehead wrasse
+246    哈氏锦鱼    Sixbar wrasse
+247    蓝绿鹦嘴唇鱼    Bird wrasse
+248    太阳丝隆头鱼    Redheaded fairy wrasse
+249    盖氏盔鱼    Yellowtail coris
+250    珠斑大咽齿鱼    Leopard wrasse
+251    珊瑚鳃棘鲈    Coral hind
+252    蓝点鳃棘鲈    Peacock hind
+253    美丽鳃棘鲈    Bluelined hind
+254    六斑鳃棘鲈    Sixblotch hind
+255    豹纹鳃棘鲈    Leopard coralgrouper
+256    珊瑚石斑鱼    Coral rockcod
+257    蜂巢石斑鱼    Honeycomb grouper
+258    月尾鳃棘鲈    Yellowedge lyretail
+259    缰纹鹦嘴鱼    Bridled parrotfish
+260    蓝点鹦嘴鱼    Bluebarred parrotfish
+261    黑鹦嘴鱼    Dusky parrotfish
+262    红紫鹦嘴鱼    Ember parrotfish
+263    褐绿鹦嘴鱼    Daisy parrotfish
+264    眼斑鹦嘴鱼    Bicolour parrotfish
+265    隆头鹦哥鱼    Green humphead parrotfish
+266    红带鹦嘴鱼    Stoplight parrotfish
+267    邦盖天竺鲷    Banggai cardinalfish
+268    睡衣天竺鲷    Pajama cardinalfish
+269    圆眼天竺鲷    Orbicular cardinalfish
+270    红点天竺鲷    Flame cardinalfish
+271    狐面兔鱼    Foxface rabbitfish
+272    单斑兔鱼    Onespot foxface
+273    黄斑篮子鱼    Orange-spotted spinefoot
+274    双带篮子鱼    Barred spinefoot
+275    斑点金花鲈    Blotchy anthias
+276    紫后花鮨    Purple queen anthias
+277    日落花鮨    Sunset anthias
+278    巴氏花鮨    Bartlett's anthias
+279    鳞鳍花鮨    Lyretail anthias
+280    华美花鮨    Resplendent anthias
+281    北太平洋巨型章鱼    Giant Pacific octopus
+282    日章鱼    Day octopus
+283    普通章鱼    Common octopus
+284    大蓝环章鱼    Greater blue-ringed octopus
+285    椰子章鱼    Coconut octopus
+286    奇妙蛸    Wunderpus octopus
+287    拟态章鱼    Mimic octopus
+288    小飞象章鱼    Dumbo octopus
+289    大王乌贼    Giant squid
+290    美洲大赤鱿    Humboldt squid
+291    莱氏拟乌贼    Bigfin reef squid
+292    萤火鱿    Firefly squid
+293    加州枪乌贼    Market squid
+294    加勒比礁鱿    Caribbean reef squid
+295    大鳍鱿    Bigfin squid
+296    幽灵蛸    Vampire squid
+297    欧洲乌贼    Common cuttlefish
+298    澳洲巨型乌贼    Giant cuttlefish
+299    火焰乌贼    Flamboyant cuttlefish
+300    宽腕乌贼    Broadclub cuttlefish
+301    波纹鳞鲀    Orange-lined triggerfish
+302    灰鳞鲀    Grey triggerfish
+303    女王鳞鲀    Queen triggerfish
+304    泰坦鳞鲀    Titan triggerfish
+305    黑鳞鲀    Black triggerfish
+306    粉尾鳞鲀    Pinktail triggerfish
+307    蓝线鳞鲀    Blue triggerfish
+308    毕加索鳞鲀    Lagoon triggerfish
+309    斜带锉鳞鲀    Reef triggerfish
+310    白颊鳞鲀    Boomerang triggerfish
+311    蓝喉鳞鲀    Bluethroat triggerfish
+312    十字纹鳞鲀    Crosshatch triggerfish
+313    地图叉鼻鲀    Map puffer
+314    黑斑叉鼻鲀    Blackspotted puffer
+315    星斑叉鼻鲀    Starry puffer
+316    细纹叉鼻鲀    Narrow-lined puffer
+317    黑鞍尖鼻鲀    Valentin's sharpnose puffer
+318    蓝点尖鼻鲀    Spotted sharpnose puffer
+319    冠纹尖鼻鲀    Crowned puffer
+320    尖吻河鲀    Caribbean sharpnose-puffer
+321    白点箱鲀    Whitespotted boxfish
+322    索罗箱鲀    Reticulate boxfish
+323    惠氏箱鲀    Whitley's boxfish
+324    长角牛鱼    Longhorn cowfish
+325    斑点牛鱼    Thornback cowfish
+326    光滑三棱箱鲀    Smooth trunkfish
+327    黄带拟羊鱼    Yellowstripe goatfish
+328    黄鳍拟羊鱼    Yellowfin goatfish
+329    条尾绯鲤    Dash-and-dot goatfish
+330    圆口绯鲤    Goldsaddle goatfish
+331    双带绯鲤    Doublebar goatfish
+332    印度绯鲤    Indian goatfish
+333    多带绯鲤    Manybar goatfish
+334    条纹羊鱼    Freckled goatfish
+335    金带羊鱼    Goldband goatfish
+336    条纹羊鲱    Striped red mullet
+337    双斑笛鲷    Two-spot red snapper
+338    五线笛鲷    Five-lined snapper
+339    孟加拉笛鲷    Bengal snapper
+340    波纹笛鲷    Blubberlip snapper
+341    驼背笛鲷    Humpback red snapper
+342    千年笛鲷    Red emperor
+343    单斑笛鲷    Onespot snapper
+344    黑尾笛鲷    Blacktail snapper
+345    金线笛鲷    Stripey snapper
+346    棋盘笛鲷    Checkered snapper
+347    紫红笛鲷    Mangrove red snapper
+348    黑白笛鲷    Black and white snapper
+349    金鳍锯鳞鱼    Blotcheye soldierfish
+350    红锯鳞鱼    Pinecone soldierfish
+351    条纹锯鳞鱼    Whitetip soldierfish
+352    黑边锯鳞鱼    Shadowfin soldierfish
+353    红松球鱼    Redcoat squirrelfish
+354    长棘松球鱼    Sabre squirrelfish
+355    银斑松球鱼    Silverspot squirrelfish
+356    点鳍松球鱼    Spotfin squirrelfish
+357    蓝鳍鲹    Bluefin trevally
+358    六带鲹    Bigeye trevally
+359    蓝跑鲹    Blue runner
+360    黄斑鲹    Yellowspotted trevally
+361    黄金鲹    Golden trevally
+362    丝鳍鲹    African pompano
+363    印度丝鳍鲹    Indian threadfish
+364    布氏鲳鲹    Snubnose pompano
+365    镰鲳鲹    Permit
+366    大眼鲹    Bigeye scad
+367    鲭圆鲹    Mackerel scad
+368    舟鲹    Pilotfish
+369    兰氏钝塘鳢    Randall's prawn goby
+370    惠氏钝塘鳢    Wheeler's shrimp goby
+371    黄虾虎    Yellow watchman goby
+372    橙点钝口鱼    Orange-spotted sleeper goby
+373    金头钝口鱼    Blueband goby
+374    冲绳珊瑚虾虎    Yellow clown goby
+375    小丑珊瑚虾虎    Broad-barred coral goby
+376    霓虹清洁虾虎    Neon goby
+377    夜叉虾虎    Yasha goby
+378    横带钝虾虎    Banded sleeper goby
+379    紫火箭鱼    Elegant firefish
+380    赫氏火箭鱼    Helfrich's dartfish
+381    黑鳍塘鳢    Blackfin dartfish
+382    蓝带塘鳢    Blue gudgeon
+383    斑马塘鳢    Zebra dartfish
+384    丝尾塘鳢    Hanae's dartfish
+385    尖翅燕鱼    Pinnate batfish
+386    圆眼燕鱼    Orbicular batfish
+387    斑点燕鱼    Humpback batfish
+388    布氏燕鱼    Golden spadefish
+389    大西洋白鲳    Atlantic spadefish
+390    圆白鲳    Orbfish
+391    斜纹胡椒鲷    Diagonal-banded sweetlips
+392    条纹胡椒鲷    Oriental sweetlips
+393    花尾胡椒鲷    Harlequin sweetlips
+394    黑斑胡椒鲷    Blackspotted sweetlips
+395    横带胡椒鲷    Crescent sweetlips
+396    花斑胡椒鲷    Painted sweetlips
+397    黄线石鲈    French grunt
+398    蓝纹石鲈    Bluestriped grunt
+399    猪口石鲈    Porkfish
+400    黑石鲈    Black margate
+
+生物形态、环境设计与图鉴撰写参考
+下列网站用作观察与核对资料，未将其照片作为游戏贴图。
+https://fishdb.sinica.edu.tw/taxon/381266-fishdb/occurrence
+https://fishesofaustralia.net.au/home/species/1029
+https://fishesofaustralia.net.au/home/species/655
+https://fishesofaustralia.net.au/home/species/318
+https://fishesofaustralia.net.au/Home/species/5025
+https://www.fisheries.noaa.gov/species/giant-manta-ray
+https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-hammerhead/
+https://www.mbari.org/project/osedax-studies/
+https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/jellies
+https://ocean.si.edu/ocean-life/invertebrates/giant-squid
+https://www.mbari.org/animal/bigfin-squid/
+https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/wunderpus
+https://australian.museum/learn/animals/fishes/giant-cuttlefish/
+https://fishesofaustralia.net.au/Home/family/12
+https://fishesofaustralia.net.au/home/family/135
+https://fishesofaustralia.net.au/Home/family/319
+https://fishesofaustralia.net.au/home/family/308
+https://fishesofaustralia.net.au/Home/family/54
+https://fishesofaustralia.net.au/Home/family/260
+https://fishesofaustralia.net.au/Home/family/50
+https://fishesofaustralia.net.au/Home/family/259
+https://fishesofaustralia.net.au/Home/species/762
+https://fishesofaustralia.net.au/Home/species/2209
+https://fishesofaustralia.net.au/home/species/2475
+https://fishesofaustralia.net.au/home/species/457
+https://fishesofaustralia.net.au/home/genus/1272

@@ -1,0 +1,223 @@
+[
+ {
+  "school": 11,
+  "key": "kakurekumanomi",
+  "point": [
+   -2.01,
+   -7.6803,
+   4.3643
+  ],
+  "size": 1.19,
+  "shape": 0,
+  "angle": 0.5152,
+  "hue": 0
+ },
+ {
+  "school": 31,
+  "key": "kakurekumanomi",
+  "point": [
+   -52.5176,
+   -3.1482,
+   -16.4973
+  ],
+  "size": 0.9025,
+  "shape": 1,
+  "angle": 0.7626,
+  "hue": 2
+ },
+ {
+  "school": 303,
+  "key": "amphiprion_frenatus",
+  "point": [
+   -67.7293,
+   -5.8533,
+   -27.5334
+  ],
+  "size": 1.1282,
+  "shape": 2,
+  "angle": -3.1246,
+  "hue": 1
+ },
+ {
+  "school": 304,
+  "key": "amphiprion_perideraion",
+  "point": [
+   -10.7463,
+   -6.3393,
+   7.085
+  ],
+  "size": 1.0312,
+  "shape": 0,
+  "angle": -1.8921,
+  "hue": 3
+ },
+ {
+  "school": 305,
+  "key": "amphiprion_bicinctus",
+  "point": [
+   44.6966,
+   -3.3249,
+   -8.7876
+  ],
+  "size": 1.0033,
+  "shape": 1,
+  "angle": 0.1759,
+  "hue": 0
+ },
+ {
+  "school": 306,
+  "key": "amphiprion_sebae",
+  "point": [
+   -62.982,
+   -6.5814,
+   -36.9604
+  ],
+  "size": 1.0689,
+  "shape": 2,
+  "angle": -2.4957,
+  "hue": 4
+ },
+ {
+  "school": 718,
+  "key": "kakurekumanomi",
+  "point": [
+   434.0,
+   -6.6583,
+   -83.9714
+  ],
+  "size": 0.9339,
+  "shape": 0,
+  "angle": 2.9299,
+  "hue": 2
+ },
+ {
+  "school": 902,
+  "key": "amphiprion_clarkii",
+  "point": [
+   433.9184,
+   -10.3922,
+   -64.4121
+  ],
+  "size": 0.9287,
+  "shape": 1,
+  "angle": -1.0981,
+  "hue": 3
+ },
+ {
+  "school": 903,
+  "key": "amphiprion_clarkii",
+  "point": [
+   -499.508,
+   -3.9625,
+   177.5296
+  ],
+  "size": 0.9565,
+  "shape": 2,
+  "angle": 1.0984,
+  "hue": 4
+ },
+ {
+  "school": 904,
+  "key": "amphiprion_frenatus",
+  "point": [
+   423.101,
+   -6.5479,
+   -87.4524
+  ],
+  "size": 1.1338,
+  "shape": 0,
+  "angle": 2.6712,
+  "hue": 2
+ },
+ {
+  "school": 905,
+  "key": "amphiprion_polymnus",
+  "point": [
+   -477.576,
+   -7.3173,
+   155.7026
+  ],
+  "size": 1.0125,
+  "shape": 1,
+  "angle": 1.7417,
+  "hue": 0
+ },
+ {
+  "school": 906,
+  "key": "amphiprion_melanopus",
+  "point": [
+   -499.0193,
+   -5.8817,
+   -131.4673
+  ],
+  "size": 0.9447,
+  "shape": 2,
+  "angle": 1.8094,
+  "hue": 1
+ },
+ {
+  "school": 907,
+  "key": "amphiprion_perideraion",
+  "point": [
+   416.0024,
+   -6.7433,
+   -77.3574
+  ],
+  "size": 1.128,
+  "shape": 0,
+  "angle": 0.3237,
+  "hue": 3
+ },
+ {
+  "school": 908,
+  "key": "amphiprion_sandaracinos",
+  "point": [
+   428.54,
+   -7.6467,
+   -111.5434
+  ],
+  "size": 0.9341,
+  "shape": 1,
+  "angle": 2.4349,
+  "hue": 4
+ },
+ {
+  "school": 909,
+  "key": "amphiprion_biaculeatus",
+  "point": [
+   -524.0486,
+   -6.3717,
+   -109.3781
+  ],
+  "size": 0.9682,
+  "shape": 2,
+  "angle": 1.0469,
+  "hue": 3
+ },
+ {
+  "school": 910,
+  "key": "amphiprion_biaculeatus",
+  "point": [
+   434.7296,
+   -6.542,
+   -95.5476
+  ],
+  "size": 1.0055,
+  "shape": 0,
+  "angle": -1.5851,
+  "hue": 1
+ },
+ {
+  "school": 911,
+  "key": "amphiprion_percula",
+  "point": [
+   420.012,
+   -6.8709,
+   -80.2834
+  ],
+  "size": 0.9021,
+  "shape": 1,
+  "angle": 3.0956,
+  "hue": 0
+ }
+]

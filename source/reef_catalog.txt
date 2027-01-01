@@ -1,0 +1,99 @@
+# key, in-game Chinese name, zone codes, behavior, adult length, morph, height multiplier, field hint / English common name
+acanthurus_leucosternon 粉蓝刺尾鱼 AQ reef 0.286 tang 1.07 黑脸、白喉和明黄背鳍把蓝色侧腹衬得格外显眼。/Powderblue surgeonfish
+acanthurus_lineatus 纵带刺尾鱼 QB reef 0.324 tang 0.99 看背上的金黄细线，蓝黑两色条带在头前弯成弧形。/Lined surgeonfish
+acanthurus_triostegus 横带刺尾鱼 BQ reef 0.217 tang 1.03 银白色体侧有几道直立黑带，最前面的一道穿过眼睛。/Convict surgeonfish
+acanthurus_olivaceus 橙斑刺尾鱼 CN pair 0.364 tang 0.92 眼后留着一抹橙色，周围的蓝边在转身时特别清楚。/Orangeblotch surgeonfish
+acanthurus_achilles 阿基里斯刺尾鱼 N pair 0.248 tang 1.06 尾柄前的橙斑像一滴倒下来的水，轮廓在逆光里也能认出。/Achilles tang
+acanthurus_japonicus 日本刺尾鱼 NR reef 0.209 tang 1.04 从眼睛到嘴角的一块白色面斑比身体亮得多。/Japanese surgeonfish
+acanthurus_sohal 骑士刺尾鱼 N solo 0.382 tang 0.89 黑色细线从头侧一直延伸到尾柄，鳍边镶着亮蓝。/Sohal surgeonfish
+acanthurus_coeruleus 大西洋蓝吊 M reef 0.279 tang 1.16 蓝紫色侧面隐藏着细密的弧线，尾柄的小黄点最容易辨认。/Atlantic blue tang
+zebrasoma_xanthurum 紫高鳍刺尾鱼 MQ pair 0.218 sail 0.92 深紫色鱼身后带着亮黄尾巴，慢游时会把高背鳍撑开。/Purple tang
+zebrasoma_velifer 高鳍刺尾鱼 CQ pair 0.341 sail 1.18 宽阔的上下鳍像两面小帆，暗带和浅带贯穿鳍面。/Sailfin tang
+zebrasoma_desjardinii 红海帆鳍吊 N pair 0.347 sail 1.12 看脸上的细点和深色尾鳍上的浅色斑点。/Desjardin's sailfin tang
+naso_lituratus 颊吻鼻鱼 QN pair 0.401 naso 0.97 橙色嘴唇和尾柄两侧的亮色小棘是显眼的标记。/Orangespine unicornfish
+chaetodon_lunula 月眉蝶鱼 Q pair 0.198 butterfly 1.02 黑眼罩后紧跟一条白弧，背部有一道斜斜的黑披肩。/Raccoon butterflyfish
+chaetodon_ornatissimus 华丽蝶鱼 AQ pair 0.181 butterfly 1.06 橙黄斜带平行排列，脸上几道黑带比身体的条纹更宽。/Ornate butterflyfish
+chaetodon_lunulatus 月斑蝶鱼 Q pair 0.143 butterfly 0.95 细细的紫线沿粉黄色鱼身倾斜，臀鳍外侧透着橘红。/Redfin butterflyfish
+chaetodon_kleinii 克氏蝶鱼 M pair 0.142 butterfly 0.94 眼带很深，头部和体侧中段则带着两片浅色。/Klein's butterflyfish
+chaetodon_ephippium 鞍斑蝶鱼 NC pair 0.256 butterfly 1.11 后背有一大片黑鞍，白色边缘沿斑块绕出一道弧。/Saddle butterflyfish
+chaetodon_vagabundus 漂泊蝶鱼 BM pair 0.201 butterfly 1.0 身上的斜线从中部向上下两端分开，尾鳍上还有一条黑带。/Vagabond butterflyfish
+chaetodon_melannotus 黑背蝶鱼 N pair 0.169 butterfly 0.96 黑色从背部向下渐渐散成小点，尾柄旁还藏着一块深斑。/Blackback butterflyfish
+chaetodon_semilarvatus 黄金蝶鱼 Q pair 0.221 butterfly 1.01 通体金黄，眼睛后面沿着脸缘弯下一道蓝边黑带。/Golden butterflyfish
+chaetodon_trifascialis 角蝶鱼 C pair 0.184 chevron 1.06 沿体侧找一排密密的折线，尾巴中间有宽阔的深色带。/Chevron butterflyfish
+chaetodon_capistratus 四眼蝶鱼 M pair 0.141 butterfly 1.02 像眼睛的黑斑长在身后。真正的眼睛藏在前面的黑带中。/Foureye butterflyfish
+chelmon_rostratus 铜带蝶鱼 BQ pair 0.204 copper 1.09 用长吻试探岩缝，背鳍末端的假眼有一圈浅色边。/Copperband butterflyfish
+heniochus_acuminatus 长鳍马夫鱼 AN reef 0.234 banner 1.03 黑白带穿过隆起的背部，背鳍前端拖着一条长长的白丝。/Pennant coralfish
+centropyge_loriculus 火焰刺尻鱼 Q pair 0.131 pygmy 0.94 橘红底色上竖着长短不一的黑带，背鳍和臀鳍都收在蓝边里。/Flame angelfish
+centropyge_bispinosa 双棘刺尻鱼 AQ pair 0.107 pygmy 1.04 深蓝和紫色包住橙色腹侧，暗纹之间透出细小的暖色斑。/Coral beauty
+centropyge_flavissima 黄化刺尻鱼 M pair 0.129 pygmy 1.03 身体是柠檬黄色，注意眼圈和鳃盖旁的一道蓝弧。/Lemonpeel angelfish
+centropyge_ferrugata 锈色刺尻鱼 N pair 0.107 pygmy 0.89 褐红的侧面洒满小黑点，鳍缘的蓝线只有侧过身才明显。/Rusty angelfish
+centropyge_argi 蓝背刺尻鱼 M pair 0.089 pygmy 0.92 金色的面部与深蓝色身体分界清晰，眼睛周围还有一圈蓝。/Cherubfish
+pomacanthus_xanthometopon 蓝面盖刺鱼 C pair 0.382 angel 1.07 从橙黄眼罩下方寻找一片由蓝色细线织成的网。/Blueface angelfish
+pomacanthus_navarchus 蓝带盖刺鱼 NQ pair 0.276 angel 0.97 两条深蓝曲带隔开橙黄色的侧腹，鳞片间隐约散布蓝点。/Majestic angelfish
+pomacanthus_semicirculatus 半环盖刺鱼 D solo 0.178 angel 1.04 幼鱼的白弧从前向后一层层绕开，尾端也有细窄的蓝线。/Koran angelfish
+pomacanthus_paru 法国神仙鱼 M solo 0.359 angel 1.16 侧面的鳞片像镶了一圈金色细边，眼睛周围也是金黄。/French angelfish
+pomacanthus_annularis 蓝环盖刺鱼 C pair 0.337 angel 1.01 从鳃盖后的小蓝环开始，数一数掠过褐色侧腹的蓝弧。/Bluering angelfish
+holacanthus_ciliaris 皇后神仙鱼 MQ solo 0.371 queen 1.09 头顶有一枚带蓝边的深色冠斑，两条尾随的鳍尖格外飘逸。/Queen angelfish
+apolemichthys_trimaculatus 三点阿波鱼 N pair 0.233 angel 0.91 金黄色侧面很干净，额头和鳃盖附近点着暗色斑。/Threespot angelfish
+amphiprion_clarkii 克氏双锯鱼 QM home 0.136 clown 1.0 三条白带中间的一条最宽，尾鳍在暗色身体后面闪着黄色。/Clark's anemonefish
+amphiprion_frenatus 番茄小丑鱼 BQ home 0.126 clown 1.08 成鱼只保留了头部的白带，红色侧面中央有一片深色。/Tomato clownfish
+amphiprion_polymnus 鞍斑双锯鱼 M home 0.123 clown 0.94 背部的白斑像一块小鞍，止在身体中段，没有延伸到腹部。/Saddleback anemonefish
+amphiprion_melanopus 黑鳍双锯鱼 N home 0.119 clown 1.04 红橙色围住深色侧腹，头后的浅带两侧有窄窄的黑边。/Cinnamon anemonefish
+amphiprion_perideraion 粉红双锯鱼 AQ home 0.102 clown 0.93 一条白线沿着浅粉色背部向后延伸，鳃盖旁另有一道白纹。/Pink skunk clownfish
+amphiprion_sandaracinos 橙色双锯鱼 Q home 0.112 clown 0.88 白线从嘴尖沿背脊延伸，侧面保留了一整片杏橙。/Orange skunk clownfish
+amphiprion_bicinctus 二带双锯鱼 C home 0.132 clown 1.06 两道宽阔的白带把橙色身体分成三段，尾鳍保持金黄。/Twoband anemonefish
+amphiprion_sebae 塞氏双锯鱼 B home 0.147 clown 0.92 第二道白带向后斜入背鳍，尾巴和腹部带有醒目的黄色。/Sebae anemonefish
+amphiprion_biaculeatus 颊棘双锯鱼 NQ home 0.154 maroon 1.14 深红褐色鱼身上有三条细白带，脸颊靠后有一根小刺。/Maroon clownfish
+amphiprion_percula 海葵双锯鱼 Q home 0.106 clown 1.01 三块宽白斑都镶着黑边，身体中间的白带略向前鼓。/Orange clownfish
+dascyllus_aruanus 三带宅泥鱼 AQ cloud 0.094 damsel 1.06 白底衬着三条黑带，尾鳍近乎透明。/Humbug damselfish
+dascyllus_melanurus 黑尾宅泥鱼 Q cloud 0.088 damsel 1.04 黑白条带延续到尾鳍，远看像连续的小旗。/Fourstripe damselfish
+dascyllus_trimaculatus 三点宅泥鱼 NC reef 0.133 damsel 1.12 幼鱼额头和两侧各有一处白斑，身体深得像墨。/Threespot dascyllus
+dascyllus_carneus 肉色宅泥鱼 M reef 0.083 damsel 1.09 靠近身体前部的宽黑带和浅色额头最能看清轮廓。/Cloudy damselfish
+chrysiptera_parasema 黄尾蓝雀鲷 BQ cloud 0.076 damsel 0.88 蓝色铺到尾柄才变成黄色，几条并排时特别醒目。/Yellowtail damselfish
+chrysiptera_hemicyanea 半蓝雀鲷 QM reef 0.078 damsel 0.91 蓝色覆盖上半身，亮黄从腹部一直连到尾巴。/Azure damselfish
+chrysiptera_taupou 斐济蓝雀鲷 M reef 0.081 damsel 0.92 背部和腹缘透出橙黄，眼睛附近的蓝色更浅。/Fiji blue devil
+chromis_cyanea 蓝光鳃雀鲷 N cloud 0.138 chromis 0.91 深叉尾上下两条暗边包住一片亮蓝，鱼群转身时格外明显。/Blue chromis
+abudefduf_vaigiensis 印太豆娘鱼 MQ school 0.182 damsel 1.0 五道黑带跨过黄色背部，银白腹侧在阳光下一闪一闪。/Indo-Pacific sergeant
+abudefduf_sexfasciatus 六带豆娘鱼 NR reef 0.158 damsel 0.95 除了体侧的黑带，尾鳍两个分叉外侧也带着深色条纹。/Scissortail sergeant
+pseudocheilinus_hexataenia 六线拟唇鱼 QA hover 0.083 wrasse 1.02 蓝紫色鱼身上横贯橘红细线，尾柄有一个小眼斑。/Sixline wrasse
+pseudocheilinus_octotaenia 八线拟唇鱼 N hover 0.129 wrasse 1.13 沿着长轴数橙色与紫蓝色交替的细纹，注意眼中穿过的两条白线。/Eightline wrasse
+halichoeres_chrysus 黄金海猪鱼 BM pair 0.119 wrasse 0.94 一身纯黄，背鳍前半有一枚深色的小圆斑。/Canary wrasse
+halichoeres_melanurus 黑尾海猪鱼 M pair 0.148 wrasse 0.97 绿色面颊上几道粉红波纹向后变得平直，尾端带黑。/Tailspot wrasse
+halichoeres_claudia 圣诞海猪鱼 C pair 0.137 wrasse 1.01 红橙色横线与竖线在绿色鱼身交织，背鳍有一块黑斑。/Christmas wrasse
+thalassoma_lunare 新月锦鱼 NQ reef 0.293 crescent 1.0 绿色侧鳞映着红色细线，尾鳍中央有一弯黄月。/Moon wrasse
+thalassoma_bifasciatum 蓝头锦鱼 M reef 0.202 wrasse 0.96 两条黑带夹着一道白色，前面是蓝色的头，后面是绿色的身体。/Bluehead wrasse
+thalassoma_hardwicke 哈氏锦鱼 B reef 0.176 wrasse 1.04 宽大的暗色鞍斑从背部垂下，脸上的粉红线条更细。/Sixbar wrasse
+gomphosus_varius 蓝绿鹦嘴唇鱼 C pair 0.271 bird 0.95 细长向下弯曲的吻部伸出很远，肩膀上有一块浅色。/Bird wrasse
+cirrhilabrus_solanorensis 太阳丝隆头鱼 Q pair 0.116 fairy 1.07 橙色额头下是一圈紫色，腹侧的蓝色在转向时更亮。/Redheaded fairy wrasse
+coris_gaimard 盖氏盔鱼 B solo 0.321 crescent 1.11 亮蓝圆点集中在后半身和背鳍下方，尾鳍金黄。/Yellowtail coris
+macropharyngodon_meleagris 珠斑大咽齿鱼 M hover 0.143 wrasse 1.15 侧面的黑色斑点让浅色身体像一张细网，胸鳍下方有橙色。/Leopard wrasse
+cephalopholis_miniata 珊瑚鳃棘鲈 CQ hover 0.349 hind 0.97 绯红色底上密布电蓝色小点，平时可以在礁壁附近看到它。/Coral hind
+cephalopholis_argus 蓝点鳃棘鲈 N hover 0.391 hind 0.88 深褐色身上散布着带暗边的小蓝点，体后还有淡淡的竖带。/Peacock hind
+cephalopholis_formosa 美丽鳃棘鲈 D hover 0.313 hind 0.97 蓝线从面颊一直拖到尾巴，在背部弯成不规则的折纹。/Bluelined hind
+cephalopholis_sexmaculata 六斑鳃棘鲈 NR hover 0.372 hind 0.92 背鳍下方的一列黑斑很醒目，红色侧腹布满细小蓝点。/Sixblotch hind
+plectropomus_leopardus 豹纹鳃棘鲈 C solo 0.621 trout 0.91 从红橙色的唇部到尾柄都能找到蓝色斑点，背部的点更密。/Leopard coralgrouper
+epinephelus_corallicola 珊瑚石斑鱼 R hover 0.346 hind 0.98 灰绿色的背部留着几块鞍状暗斑，小黑点从脸上一直延伸到鳍面。/Coral rockcod
+epinephelus_merra 蜂巢石斑鱼 N hover 0.277 hind 0.94 深褐色多边斑块挤在一起，中间留下细细的浅色网格。/Honeycomb grouper
+variola_louti 月尾鳃棘鲈 D solo 0.574 lyre 1.08 尾鳍上下两端都延长成弯钩，边缘的鲜黄色和底色反差很大。/Yellowedge lyretail
+scarus_frenatus 缰纹鹦嘴鱼 NM solo 0.385 parrot 1.01 嘴角向后牵出亮色的缰纹，粗大的鳞片从蓝绿渐变到青色。/Bridled parrotfish
+scarus_ghobban 蓝点鹦嘴鱼 MQ pair 0.471 parrot 1.06 大片黄绿色鳞片间点缀着浅蓝，背鳍和臀鳍边缘也能看到蓝色。/Bluebarred parrotfish
+scarus_niger 黑鹦嘴鱼 C solo 0.334 parrot 1.02 暗色鳞片在侧光下显出绿色边缘，眼后拖着一道浅线。/Dusky parrotfish
+scarus_rubroviolaceus 红紫鹦嘴鱼 N solo 0.546 parrot 0.92 头部的蓝绿线条围着嘴弯曲，后半身带着红紫色的亮斑。/Ember parrotfish
+chlorurus_sordidus 褐绿鹦嘴鱼 B pair 0.338 parrot 1.03 体侧的粗大鳞片边缘泛粉，尾柄前有一片明亮的浅色。/Daisy parrotfish
+cetoscarus_ocellatus 眼斑鹦嘴鱼 Q solo 0.289 parrot 1.07 幼鱼通体浅白，额头到鳃盖是一大片橙红，背鳍有黑色眼斑。/Bicolour parrotfish
+bolbometopon_muricatum 隆头鹦哥鱼 N solo 1.172 hump 1.14 额头高高突起，粗壮的身体和喙状牙板在远处就能分辨。/Green humphead parrotfish
+sparisoma_viride 红带鹦嘴鱼 M solo 0.393 parrot 1.02 鳃盖后方亮黄的小斑在绿色鱼身上格外显眼，尾巴上下也带黄。/Stoplight parrotfish
+pterapogon_kauderni 邦盖天竺鲷 Q reef 0.086 cardinal 1.17 长长的鳍条上点着小白点，三道宽黑带把银色身体分开。/Banggai cardinalfish
+sphaeramia_nematoptera 睡衣天竺鲷 Q reef 0.089 cardinal 1.04 黄绿的头、红眼睛和布满粉红圆点的后半身，像穿了两种布料。/Pajama cardinalfish
+sphaeramia_orbicularis 圆眼天竺鲷 R reef 0.113 cardinal 0.91 身体中间只有一道宽带，后半部散布着深褐色小点。/Orbicular cardinalfish
+apogon_maculatus 红点天竺鲷 D reef 0.103 cardinal 0.83 橙红色小鱼，大黑点分别留在体侧后部和尾柄上。/Flame cardinalfish
+siganus_vulpinus 狐面兔鱼 AQ pair 0.234 rabbit 1.12 狐狸般的长脸上有一条黑色眼带，胸前近黑，身体则是亮黄。/Foxface rabbitfish
+siganus_unimaculatus 单斑兔鱼 M pair 0.193 rabbit 1.03 黄色侧腹后方有一枚独立黑斑，头部也是黑白相间。/Onespot foxface
+siganus_guttatus 黄斑篮子鱼 RN reef 0.319 rabbit 1.08 褐黄色小圆斑几乎铺满全身，背鳍末端另有一个较大的金斑。/Orange-spotted spinefoot
+siganus_doliatus 双带篮子鱼 Q pair 0.236 rabbit 0.97 金黄的背部上横着浅蓝细带，头部被两道深色斜带隔开。/Barred spinefoot
+odontanthias_borbonius 斑点金花鲈 I pair 0.162 anthias 1.08 大块橘黄色斑纹散落在粉色鱼身上，尾鳍上下分叉带着亮黄。/Blotchy anthias
+pseudanthias_tuka 紫后花鮨 N cloud 0.111 anthias 0.93 紫罗兰色身体上方是一条明黄背带，在暗处看起来像一道光。/Purple queen anthias
+pyronotanthias_parvirostris 日落花鮨 C cloud 0.107 anthias 1.01 金黄背部向下渐变到粉红，眼睛和背鳍之间牵着一条紫红细线。/Sunset anthias
+pseudanthias_bartlettorum 巴氏花鮨 MQ cloud 0.093 anthias 0.94 体色在上半部和下半部截然不同，尾鳍分叉也各带一种颜色。/Bartlett's anthias
+pseudanthias_squamipinnis 鳞鳍花鮨 B cloud 0.132 anthias 0.93 雄鱼的背鳍前端有一根加长的鳍条，眼睛下方伸出一束橙色细线。/Lyretail anthias
+pseudanthias_pulcherrimus 华美花鮨 N reef 0.092 anthias 0.86 红色侧身中段有一条偏紫的窄带，前端一直靠近眼睛。/Resplendent anthias

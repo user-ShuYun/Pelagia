@@ -1,0 +1,182 @@
+{
+ "enteroctopus_dofleini": {
+  "model": "mantle_enteroctopus_dofleini",
+  "english": "Giant Pacific octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 60
+ },
+ "octopus_cyanea": {
+  "model": "mantle_octopus_cyanea",
+  "english": "Day octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 61
+ },
+ "octopus_vulgaris": {
+  "model": "mantle_octopus_vulgaris",
+  "english": "Common octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 62
+ },
+ "hapalochlaena_lunulata": {
+  "model": "mantle_hapalochlaena_lunulata",
+  "english": "Greater blue-ringed octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 63
+ },
+ "amphioctopus_marginatus": {
+  "model": "mantle_amphioctopus_marginatus",
+  "english": "Coconut octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 64
+ },
+ "wunderpus_photogenicus": {
+  "model": "mantle_wunderpus_photogenicus",
+  "english": "Wunderpus octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 65
+ },
+ "thaumoctopus_mimicus": {
+  "model": "mantle_thaumoctopus_mimicus",
+  "english": "Mimic octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 66
+ },
+ "grimpoteuthis": {
+  "model": "mantle_grimpoteuthis",
+  "english": "Dumbo octopus",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 67
+ },
+ "architeuthis_dux": {
+  "model": "mantle_architeuthis_dux",
+  "english": "Giant squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 68
+ },
+ "dosidicus_gigas": {
+  "model": "mantle_dosidicus_gigas",
+  "english": "Humboldt squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 69
+ },
+ "sepioteuthis_lessoniana": {
+  "model": "mantle_sepioteuthis_lessoniana",
+  "english": "Bigfin reef squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 70
+ },
+ "watasenia_scintillans": {
+  "model": "mantle_watasenia_scintillans",
+  "english": "Firefly squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 71
+ },
+ "doryteuthis_opalescens": {
+  "model": "mantle_doryteuthis_opalescens",
+  "english": "Market squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 72
+ },
+ "sepioteuthis_sepioidea": {
+  "model": "mantle_sepioteuthis_sepioidea",
+  "english": "Caribbean reef squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 73
+ },
+ "magnapinna": {
+  "model": "mantle_magnapinna",
+  "english": "Bigfin squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 74
+ },
+ "vampyroteuthis_infernalis": {
+  "model": "mantle_vampyroteuthis_infernalis",
+  "english": "Vampire squid",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": false,
+  "skin": 75
+ },
+ "sepia_officinalis": {
+  "model": "mantle_sepia_officinalis",
+  "english": "Common cuttlefish",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 76
+ },
+ "sepia_apama": {
+  "model": "mantle_sepia_apama",
+  "english": "Giant cuttlefish",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 77
+ },
+ "metasepia_pfefferi": {
+  "model": "mantle_metasepia_pfefferi",
+  "english": "Flamboyant cuttlefish",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 78
+ },
+ "sepia_latimanus": {
+  "model": "mantle_sepia_latimanus",
+  "english": "Broadclub cuttlefish",
+  "frequency": 0.512,
+  "amp": 0.42,
+  "wave": 1.01,
+  "flat": true,
+  "skin": 79
+ }
+}

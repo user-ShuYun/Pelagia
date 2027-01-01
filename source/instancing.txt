@@ -1,0 +1,135 @@
+func read_plants(name):
+	var f=FileAccess.open("res://assets/ocean/"+name+".pdat",FileAccess.READ)
+	var keys=[]
+	for i in f.get_32():
+		var k=f.get_buffer(f.get_32()).get_string_from_utf8()
+		keys.append(k)
+		var chain=[geo(k)]
+		for j in range(1,4):
+			var simple="lod%d_"%j+k
+			if ResourceLoader.exists("res://assets/meshes/"+simple+".res"):chain.append(geo(simple))
+			else:chain.append(chain[-1])
+		levels[k]=chain
+		species[k]=[]
+		batches[k]=[null,null,null,null]
+	for i in f.get_32():
+		var cell=Vector2i(f.get_32(),f.get_32())
+		var model=keys[f.get_32()]
+		var tier=f.get_32()
+		var count=f.get_32()
+		var values=f.get_buffer(count*64).to_float32_array()
+		var locs=PackedVector3Array()
+		var size=PackedFloat32Array()
+		var factor=1.
+		if model.begins_with("c_fan"):factor=1.14
+		elif model.begins_with("c_grass") or model.begins_with("c_anem"):factor=.62
+		elif model.begins_with("c_"):factor=.9
+		for j in range(0,count*16,16):
+			locs.append(Vector3(values[j+3],values[j+7],values[j+11]))
+			var axis=Vector3(values[j],values[j+4],values[j+8])
+			size.append(1./maxf(.03,axis.length_squared()*factor*factor))
+		var cell_center=Vector2(cell.x*14.+7.,cell.y*14.+7.)
+		species[model].append([cell_center,tier,values,locs,size])
+	for i in f.get_32():
+		var c=f.get_buffer(28).to_float32_array()
+		var key=Vector2i(floor(c[0]/12.),floor(c[2]/12.))
+		if not cells.has(key):cells[key]=[]
+		cells[key].append([Vector3(c[0],c[1],c[2]),Vector3(c[3],c[4],c[5]),c[6]])
+	f.close()
+
+func recull(key:String, eye:Vector3):
+	# Build four instance streams for a species. Updates are staggered as
+	# the player moves. Looking around never requires rebuilding a batch.
+	var buffers:Array[PackedFloat32Array]=[PackedFloat32Array(),PackedFloat32Array(),PackedFloat32Array(),PackedFloat32Array()]
+	var origin=Vector2(eye.x,eye.z)
+	var factor:float=[1.72,1.,.52][quality]
+	var is_rock=key.begins_with("r_")
+	var is_grass=key.begins_with("c_grass")
+	var maxd2=[0.,0.,0.,0.]
+	var range2=[0.,0.,0.,0.]
+	for tier in range(4):
+		var d:float=ranges[tier]
+		if is_grass:d*=.79
+		maxd2[tier]=(d+10.0)*(d+10.0)
+		range2[tier]=d*d
+	for group in species[key]:
+		var tier:int=group[1]
+		if origin.distance_squared_to(group[0])>maxd2[tier]:continue
+		var positions:PackedVector3Array=group[3]
+		var sizes:PackedFloat32Array=group[4]
+		var values:PackedFloat32Array=group[2]
+		var d2:float=range2[tier]
+		for i in positions.size():
+			var dist:float=eye.distance_squared_to(positions[i])
+			if dist>d2:continue
+			var ratio:float=dist*sizes[i]*factor
+			var level=0 if ratio<6.25 else (1 if ratio<31.5 else (2 if ratio<130. else 3))
+			buffers[level].append_array(values.slice(i*16,i*16+16))
+	for level in range(4):
+		var stream:PackedFloat32Array=buffers[level]
+		var inst:MultiMeshInstance3D=batches[key][level]
+		if not stream:
+			if inst:inst.visible=false
+			continue
+		var multi:MultiMesh
+		if inst==null:
+			inst=MultiMeshInstance3D.new()
+			multi=MultiMesh.new()
+			multi.transform_format=MultiMesh.TRANSFORM_3D
+			multi.use_custom_data=true
+			multi.mesh=levels[key][level]
+			inst.multimesh=multi
+			inst.material_override=stone if is_rock else coral
+			inst.lod_bias=.60
+			add_child(inst)
+			batches[key][level]=inst
+		else:multi=inst.multimesh
+		inst.cast_shadow=1 if (level<2 or (is_rock and level==2)) and not is_grass else 0
+		inst.visible=true
+		var count=stream.size()/16
+		if multi.instance_count!=count:multi.instance_count=count
+		multi.buffer=stream
+
+func refresh(p:Vector3,immediate=false):
+	if quality!=sea.quality:
+		quality=sea.quality
+		ranges=[[12.,20.,32.,61.],[16.,26.,42.,76.],[19.,33.,51.,92.]][quality]
+		immediate=true
+	if immediate or last_view.distance_squared_to(p)>12.:
+		last_view=p
+		var cell=Vector2i(floor(p.x/12.),floor(p.z/12.))
+		near_rocks.clear()
+		far_rocks.clear()
+		for xx in range(cell.x-3,cell.x+4):
+			for zz in range(cell.y-3,cell.y+4):
+				var key=Vector2i(xx,zz)
+				if not cells.has(key):continue
+				for rock in cells[key]:
+					if rock[0].distance_squared_to(p)<169.:near_rocks.append(rock)
+					far_rocks.append(rock)
+	if immediate or (lod_cursor>=lod_keys.size() and lod_eye.distance_squared_to(p)>.49):
+		lod_keys=species.keys()
+		lod_cursor=0
+		lod_eye=p
+	var budget=Time.get_ticks_usec()+1000
+	while lod_cursor<lod_keys.size():
+		recull(lod_keys[lod_cursor],p)
+		lod_cursor+=1
+		if not immediate and Time.get_ticks_usec()>budget:break
+
+func breakdown(q):
+	var cost={}
+	for key in batches:
+		for i in 4:
+			var node=batches[key][i]
+			if not node:continue
+			var multi=node.multimesh
+			if not node.visible:continue
+			var cat="rock" if key.begins_with("r_") else ("fan" if "fan" in key else ("grass" if "grass" in key else "reef"))
+			node.visible=(q=="all" or q==cat or q=="noshadow")
+			if q=="noshadow":node.cast_shadow=0
+			if not node.visible:continue
+			var k=cat+"_%d"%i
+			cost[k]=cost.get(k,0)+multi.instance_count*multi.mesh.surface_get_array_index_len(0)/3
+	print("COST ",q," ",cost)
+

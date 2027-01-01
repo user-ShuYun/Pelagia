@@ -1,0 +1,902 @@
+{
+ "balistapus_undulatus": {
+  "english": "Orange-lined triggerfish",
+  "frequency": 2.0369072164948454,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_balistapus_undulatus"
+ },
+ "balistes_capriscus": {
+  "english": "Grey triggerfish",
+  "frequency": 1.7526760563380281,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_balistes_capriscus"
+ },
+ "balistes_vetula": {
+  "english": "Queen triggerfish",
+  "frequency": 1.8196875,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_balistes_vetula"
+ },
+ "balistoides_viridescens": {
+  "english": "Titan triggerfish",
+  "frequency": 1.5801349072512647,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_balistoides_viridescens"
+ },
+ "melichthys_niger": {
+  "english": "Black triggerfish",
+  "frequency": 1.8965217391304348,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_melichthys_niger"
+ },
+ "melichthys_vidua": {
+  "english": "Pinktail triggerfish",
+  "frequency": 1.9712101910828026,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_melichthys_vidua"
+ },
+ "pseudobalistes_fuscus": {
+  "english": "Blue triggerfish",
+  "frequency": 1.8416129032258064,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_pseudobalistes_fuscus"
+ },
+ "rhinecanthus_aculeatus": {
+  "english": "Lagoon triggerfish",
+  "frequency": 2.310403587443946,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_rhinecanthus_aculeatus"
+ },
+ "rhinecanthus_rectangulus": {
+  "english": "Reef triggerfish",
+  "frequency": 2.26987012987013,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_rhinecanthus_rectangulus"
+ },
+ "sufflamen_bursa": {
+  "english": "Boomerang triggerfish",
+  "frequency": 2.3769668246445494,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_sufflamen_bursa"
+ },
+ "xanthichthys_auromarginatus": {
+  "english": "Bluethroat triggerfish",
+  "frequency": 2.0925547445255472,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_xanthichthys_auromarginatus"
+ },
+ "xanthichthys_mento": {
+  "english": "Crosshatch triggerfish",
+  "frequency": 2.06226148409894,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_xanthichthys_mento"
+ },
+ "arothron_mappa": {
+  "english": "Map puffer",
+  "frequency": 1.6315254237288135,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_arothron_mappa"
+ },
+ "arothron_nigropunctatus": {
+  "english": "Blackspotted puffer",
+  "frequency": 2.0369072164948454,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_arothron_nigropunctatus"
+ },
+ "arothron_stellatus": {
+  "english": "Starry puffer",
+  "frequency": 1.465436408977556,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_arothron_stellatus"
+ },
+ "arothron_manilensis": {
+  "english": "Narrow-lined puffer",
+  "frequency": 2.19668016194332,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_arothron_manilensis"
+ },
+ "canthigaster_valentini": {
+  "english": "Valentin's sharpnose puffer",
+  "frequency": 3.01,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_canthigaster_valentini"
+ },
+ "canthigaster_solandri": {
+  "english": "Spotted sharpnose puffer",
+  "frequency": 3.01,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_canthigaster_solandri"
+ },
+ "canthigaster_coronata": {
+  "english": "Crowned puffer",
+  "frequency": 3.01,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_canthigaster_coronata"
+ },
+ "canthigaster_rostrata": {
+  "english": "Caribbean sharpnose-puffer",
+  "frequency": 3.01,
+  "amp": 0.327,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_canthigaster_rostrata"
+ },
+ "ostracion_meleagris": {
+  "english": "Whitespotted boxfish",
+  "frequency": 2.4194117647058824,
+  "amp": 0.246,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ostracion_meleagris"
+ },
+ "ostracion_solorensis": {
+  "english": "Reticulate boxfish",
+  "frequency": 3.01,
+  "amp": 0.246,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ostracion_solorensis"
+ },
+ "ostracion_whitleyi": {
+  "english": "Whitley's boxfish",
+  "frequency": 2.6574418604651164,
+  "amp": 0.246,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ostracion_whitleyi"
+ },
+ "lactoria_cornuta": {
+  "english": "Longhorn cowfish",
+  "frequency": 2.099558823529412,
+  "amp": 0.246,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lactoria_cornuta"
+ },
+ "lactoria_fornasini": {
+  "english": "Thornback cowfish",
+  "frequency": 2.566229508196721,
+  "amp": 0.246,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lactoria_fornasini"
+ },
+ "lactophrys_triqueter": {
+  "english": "Smooth trunkfish",
+  "frequency": 2.2009756097560977,
+  "amp": 0.246,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lactophrys_triqueter"
+ },
+ "mulloidichthys_flavolineatus": {
+  "english": "Yellowstripe goatfish",
+  "frequency": 2.16755905511811,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_mulloidichthys_flavolineatus"
+ },
+ "mulloidichthys_vanicolensis": {
+  "english": "Yellowfin goatfish",
+  "frequency": 2.0307849829351534,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_mulloidichthys_vanicolensis"
+ },
+ "parupeneus_barberinus": {
+  "english": "Dash-and-dot goatfish",
+  "frequency": 1.916785714285714,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_parupeneus_barberinus"
+ },
+ "parupeneus_cyclostomus": {
+  "english": "Goldsaddle goatfish",
+  "frequency": 1.8196875,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_parupeneus_cyclostomus"
+ },
+ "parupeneus_bifasciatus": {
+  "english": "Doublebar goatfish",
+  "frequency": 2.0369072164948454,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_parupeneus_bifasciatus"
+ },
+ "parupeneus_indicus": {
+  "english": "Indian goatfish",
+  "frequency": 2.0856521739130436,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_parupeneus_indicus"
+ },
+ "parupeneus_multifasciatus": {
+  "english": "Manybar goatfish",
+  "frequency": 2.179840637450199,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_parupeneus_multifasciatus"
+ },
+ "upeneus_tragula": {
+  "english": "Freckled goatfish",
+  "frequency": 2.3653521126760566,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_upeneus_tragula"
+ },
+ "upeneus_moluccensis": {
+  "english": "Goldband goatfish",
+  "frequency": 2.4648730964467003,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_upeneus_moluccensis"
+ },
+ "mullus_surmuletus": {
+  "english": "Striped red mullet",
+  "frequency": 2.1286363636363634,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_mullus_surmuletus"
+ },
+ "lutjanus_bohar": {
+  "english": "Two-spot red snapper",
+  "frequency": 1.5465420560747662,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_bohar"
+ },
+ "lutjanus_quinquelineatus": {
+  "english": "Five-lined snapper",
+  "frequency": 2.188192771084337,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_quinquelineatus"
+ },
+ "lutjanus_bengalensis": {
+  "english": "Bengal snapper",
+  "frequency": 2.3051785714285713,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_bengalensis"
+ },
+ "lutjanus_rivulatus": {
+  "english": "Blubberlip snapper",
+  "frequency": 1.589225473321859,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_rivulatus"
+ },
+ "lutjanus_gibbus": {
+  "english": "Humpback red snapper",
+  "frequency": 1.8772881355932203,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_gibbus"
+ },
+ "lutjanus_sebae": {
+  "english": "Red emperor",
+  "frequency": 1.6976923076923076,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_sebae"
+ },
+ "lutjanus_monostigma": {
+  "english": "Onespot snapper",
+  "frequency": 1.935731707317073,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_monostigma"
+ },
+ "lutjanus_fulvus": {
+  "english": "Blacktail snapper",
+  "frequency": 1.9901628664495115,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_fulvus"
+ },
+ "lutjanus_carponotatus": {
+  "english": "Stripey snapper",
+  "frequency": 2.0158389261744967,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_carponotatus"
+ },
+ "lutjanus_decussatus": {
+  "english": "Checkered snapper",
+  "frequency": 1.9765384615384614,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_decussatus"
+ },
+ "lutjanus_argentimaculatus": {
+  "english": "Mangrove red snapper",
+  "frequency": 1.5556050955414011,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_lutjanus_argentimaculatus"
+ },
+ "macolor_niger": {
+  "english": "Black and white snapper",
+  "frequency": 1.7750364963503649,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_macolor_niger"
+ },
+ "myripristis_berndti": {
+  "english": "Blotcheye soldierfish",
+  "frequency": 2.2553846153846155,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_myripristis_berndti"
+ },
+ "myripristis_murdjan": {
+  "english": "Pinecone soldierfish",
+  "frequency": 2.4648730964467003,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_myripristis_murdjan"
+ },
+ "myripristis_vittata": {
+  "english": "Whitetip soldierfish",
+  "frequency": 2.3769668246445494,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_myripristis_vittata"
+ },
+ "myripristis_adusta": {
+  "english": "Shadowfin soldierfish",
+  "frequency": 2.078848920863309,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_myripristis_adusta"
+ },
+ "sargocentron_rubrum": {
+  "english": "Redcoat squirrelfish",
+  "frequency": 2.294867256637168,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_sargocentron_rubrum"
+ },
+ "sargocentron_spiniferum": {
+  "english": "Sabre squirrelfish",
+  "frequency": 1.8024365482233502,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_sargocentron_spiniferum"
+ },
+ "sargocentron_caudimaculatum": {
+  "english": "Silverspot squirrelfish",
+  "frequency": 2.331780821917808,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_sargocentron_caudimaculatum"
+ },
+ "neoniphon_sammara": {
+  "english": "Spotfin squirrelfish",
+  "frequency": 2.3427649769585255,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_neoniphon_sammara"
+ },
+ "caranx_melampygus": {
+  "english": "Bluefin trevally",
+  "frequency": 1.4980246913580246,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_caranx_melampygus"
+ },
+ "caranx_sexfasciatus": {
+  "english": "Bigeye trevally",
+  "frequency": 1.5954973821989529,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_caranx_sexfasciatus"
+ },
+ "caranx_crysos": {
+  "english": "Blue runner",
+  "frequency": 1.6792561983471073,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_caranx_crysos"
+ },
+ "carangoides_fulvoguttatus": {
+  "english": "Yellowspotted trevally",
+  "frequency": 1.56998352553542,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_carangoides_fulvoguttatus"
+ },
+ "gnathanodon_speciosus": {
+  "english": "Golden trevally",
+  "frequency": 1.8058163265306122,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_gnathanodon_speciosus"
+ },
+ "alectis_ciliaris": {
+  "english": "African pompano",
+  "frequency": 1.903157894736842,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_alectis_ciliaris"
+ },
+ "alectis_indica": {
+  "english": "Indian threadfish",
+  "frequency": 1.7674038461538462,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_alectis_indica"
+ },
+ "trachinotus_blochii": {
+  "english": "Snubnose pompano",
+  "frequency": 1.7318367346938774,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_trachinotus_blochii"
+ },
+ "trachinotus_falcatus": {
+  "english": "Permit",
+  "frequency": 1.5582692307692307,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_trachinotus_falcatus"
+ },
+ "selar_crumenophthalmus": {
+  "english": "Bigeye scad",
+  "frequency": 2.15556420233463,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_selar_crumenophthalmus"
+ },
+ "decapterus_macarellus": {
+  "english": "Mackerel scad",
+  "frequency": 2.0557894736842104,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_decapterus_macarellus"
+ },
+ "naucrates_ductor": {
+  "english": "Pilotfish",
+  "frequency": 1.894335260115607,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_naucrates_ductor"
+ },
+ "amblyeleotris_randalli": {
+  "english": "Randall's prawn goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_amblyeleotris_randalli"
+ },
+ "amblyeleotris_wheeleri": {
+  "english": "Wheeler's shrimp goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_amblyeleotris_wheeleri"
+ },
+ "cryptocentrus_cinctus": {
+  "english": "Yellow watchman goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_cryptocentrus_cinctus"
+ },
+ "valenciennea_puellaris": {
+  "english": "Orange-spotted sleeper goby",
+  "frequency": 2.8684768211920533,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_valenciennea_puellaris"
+ },
+ "valenciennea_strigata": {
+  "english": "Blueband goby",
+  "frequency": 2.7918987341772152,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_valenciennea_strigata"
+ },
+ "gobiodon_okinawae": {
+  "english": "Yellow clown goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_gobiodon_okinawae"
+ },
+ "gobiodon_histrio": {
+  "english": "Broad-barred coral goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_gobiodon_histrio"
+ },
+ "elacatinus_oceanops": {
+  "english": "Neon goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_elacatinus_oceanops"
+ },
+ "stonogobiops_yasha": {
+  "english": "Yasha goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_stonogobiops_yasha"
+ },
+ "amblygobius_phalaena": {
+  "english": "Banded sleeper goby",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_amblygobius_phalaena"
+ },
+ "nemateleotris_decora": {
+  "english": "Elegant firefish",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_nemateleotris_decora"
+ },
+ "nemateleotris_helfrichi": {
+  "english": "Helfrich's dartfish",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_nemateleotris_helfrichi"
+ },
+ "ptereleotris_evides": {
+  "english": "Blackfin dartfish",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ptereleotris_evides"
+ },
+ "ptereleotris_heteroptera": {
+  "english": "Blue gudgeon",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ptereleotris_heteroptera"
+ },
+ "ptereleotris_zebra": {
+  "english": "Zebra dartfish",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ptereleotris_zebra"
+ },
+ "ptereleotris_hanae": {
+  "english": "Hanae's dartfish",
+  "frequency": 3.01,
+  "amp": 0.639,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ptereleotris_hanae"
+ },
+ "platax_pinnatus": {
+  "english": "Pinnate batfish",
+  "frequency": 2.0925547445255472,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_platax_pinnatus"
+ },
+ "platax_orbicularis": {
+  "english": "Orbicular batfish",
+  "frequency": 1.8629916897506926,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_platax_orbicularis"
+ },
+ "platax_batavianus": {
+  "english": "Humpback batfish",
+  "frequency": 1.8323076923076922,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_platax_batavianus"
+ },
+ "platax_boersii": {
+  "english": "Golden spadefish",
+  "frequency": 1.8900000000000001,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_platax_boersii"
+ },
+ "chaetodipterus_faber": {
+  "english": "Atlantic spadefish",
+  "frequency": 1.8161658031088082,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_chaetodipterus_faber"
+ },
+ "ephippus_orbis": {
+  "english": "Orbfish",
+  "frequency": 2.3372477064220183,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_ephippus_orbis"
+ },
+ "plectorhinchus_lineatus": {
+  "english": "Diagonal-banded sweetlips",
+  "frequency": 1.694140127388535,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_plectorhinchus_lineatus"
+ },
+ "plectorhinchus_vittatus": {
+  "english": "Oriental sweetlips",
+  "frequency": 1.7584834123222748,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_plectorhinchus_vittatus"
+ },
+ "plectorhinchus_chaetodonoides": {
+  "english": "Harlequin sweetlips",
+  "frequency": 1.9505590062111802,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_plectorhinchus_chaetodonoides"
+ },
+ "plectorhinchus_gaterinus": {
+  "english": "Blackspotted sweetlips",
+  "frequency": 1.812680412371134,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_plectorhinchus_gaterinus"
+ },
+ "plectorhinchus_cinctus": {
+  "english": "Crescent sweetlips",
+  "frequency": 1.6683400809716598,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_plectorhinchus_cinctus"
+ },
+ "plectorhinchus_picus": {
+  "english": "Painted sweetlips",
+  "frequency": 1.6409596928982726,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_plectorhinchus_picus"
+ },
+ "haemulon_flavolineatum": {
+  "english": "French grunt",
+  "frequency": 2.4194117647058824,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_haemulon_flavolineatum"
+ },
+ "haemulon_sciurus": {
+  "english": "Bluestriped grunt",
+  "frequency": 2.0856521739130436,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_haemulon_sciurus"
+ },
+ "anisotremus_virginicus": {
+  "english": "Porkfish",
+  "frequency": 2.06226148409894,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_anisotremus_virginicus"
+ },
+ "anisotremus_surinamensis": {
+  "english": "Black margate",
+  "frequency": 1.8710924369747899,
+  "amp": 0.518,
+  "wave": 1.082,
+  "flat": false,
+  "skin": 50,
+  "model": "shelf_anisotremus_surinamensis"
+ }
+}

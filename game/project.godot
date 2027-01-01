@@ -1,0 +1,80 @@
+; Pelagia - first-person ocean field survey
+config_version=5
+
+[application]
+config/name="深澜 · PELAGIA"
+config/icon="res://icon.svg"
+config/version="1.3.0"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Pelagia"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+boot_splash/bg_color=Color(0.004, 0.045, 0.08, 1)
+boot_splash/show_image=true
+boot_splash/fullsize=false
+boot_splash/image="res://assets/emblem.png"
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/dpi/allow_hidpi=true
+window/vsync/vsync_mode=1
+
+[rendering]
+renderer/rendering_method="forward_plus"
+textures/default_filters/anisotropic_filtering_level=3
+anti_aliasing/quality/use_taa=false
+anti_aliasing/quality/screen_space_aa=0
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=2
+lights_and_shadows/positional_shadow/atlas_size=2048
+environment/ssao/quality=2
+environment/ssao/half_size=true
+environment/ssil/quality=2
+environment/ssil/half_size=true
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.002, 0.022, 0.046, 1)
+
+
+[shader_globals]
+
+tidal_time={
+"type": "float",
+"value": 0.0
+}
+sea_sun={
+"type": "vec3",
+"value": Vector3(0.36, 0.79, -0.55)
+}
+sea_spectrum={
+"type": "vec3",
+"value": Vector3(1, 1, 1)
+}
+sea_day={
+"type": "float",
+"value": 1.0
+}
+sea_dusk={
+"type": "float",
+"value": 0.0
+}
+sea_kelp={
+"type": "float",
+"value": 0.0
+}
+sea_lamp={
+"type": "float",
+"value": 0.0
+}
+sea_quality={
+"type": "float",
+"value": 1.0
+}
+sea_bloomlife={
+"type": "float",
+"value": 0.0
+}
+

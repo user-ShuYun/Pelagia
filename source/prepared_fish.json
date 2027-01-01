@@ -1,0 +1,2424 @@
+{
+ "buri": {
+  "key": "buri",
+  "length": 0.8,
+  "frequency": 1.4,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.003000020980835,
+   0.38600000739097595,
+   0.20000000298023224
+  ]
+ },
+ "hiramasa": {
+  "key": "hiramasa",
+  "length": 0.9,
+  "frequency": 1.4,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.39500001072883606,
+   0.1889999955892563
+  ]
+ },
+ "isaki": {
+  "key": "isaki",
+  "length": 0.35,
+  "frequency": 1.8,
+  "amp": 0.75,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.49300000071525574,
+   0.1979999989271164
+  ]
+ },
+ "isaki_young": {
+  "key": "isaki_young",
+  "length": 0.25,
+  "frequency": 1.8,
+  "amp": 0.75,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.49300000071525574,
+   0.20100000500679016
+  ]
+ },
+ "kamasu": {
+  "key": "kamasu",
+  "length": 0.35,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.28600001335144043,
+   0.17100000381469727
+  ]
+ },
+ "kasago": {
+  "key": "kasago",
+  "length": 0.22,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5339999794960022,
+   0.23499999940395355
+  ]
+ },
+ "kihada": {
+  "key": "kihada",
+  "length": 1.0,
+  "frequency": 1.6,
+  "amp": 0.6,
+  "wave": 1.2,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4729999899864197,
+   0.20999999344348907
+  ]
+ },
+ "kuchibuto": {
+  "key": "kuchibuto",
+  "length": 0.4,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.546999990940094,
+   0.21699999272823334
+  ]
+ },
+ "kurodai": {
+  "key": "kurodai",
+  "length": 0.4,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5680000185966492,
+   0.20399999618530273
+  ]
+ },
+ "madai": {
+  "key": "madai",
+  "length": 0.45,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5580000281333923,
+   0.2029999941587448
+  ]
+ },
+ "magochi": {
+  "key": "magochi",
+  "length": 0.45,
+  "frequency": 1.3,
+  "amp": 0.65,
+  "wave": 0.85,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.33899998664855957,
+   0.23999999463558197
+  ]
+ },
+ "mebaru": {
+  "key": "mebaru",
+  "length": 0.22,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5630000233650208,
+   0.2240000069141388
+  ]
+ },
+ "onagagure": {
+  "key": "onagagure",
+  "length": 0.45,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5400000214576721,
+   0.20999999344348907
+  ]
+ },
+ "saba": {
+  "key": "saba",
+  "length": 0.35,
+  "frequency": 2.2,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.382999986410141,
+   0.210999995470047
+  ]
+ },
+ "sawara": {
+  "key": "sawara",
+  "length": 0.8,
+  "frequency": 1.5,
+  "amp": 0.7,
+  "wave": 1.05,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.28299999237060547,
+   0.1599999964237213
+  ]
+ },
+ "shibudai": {
+  "key": "shibudai",
+  "length": 0.4,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5550000071525574,
+   0.20399999618530273
+  ]
+ },
+ "tachiuo": {
+  "key": "tachiuo",
+  "length": 1.0,
+  "frequency": 1.1,
+  "amp": 0.5,
+  "wave": 0.55,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.9929999709129333,
+   0.12200000137090683,
+   0.07900000363588333
+  ]
+ },
+ "aigo": {
+  "key": "aigo",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4790000021457672,
+   0.19300000369548798
+  ]
+ },
+ "ainame": {
+  "key": "ainame",
+  "length": 0.3,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4099999964237213,
+   0.16599999368190765
+  ]
+ },
+ "aji": {
+  "key": "aji",
+  "length": 0.25,
+  "frequency": 2.4,
+  "amp": 0.75,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.39899998903274536,
+   0.16200000047683716
+  ]
+ },
+ "akahata": {
+  "key": "akahata",
+  "length": 0.3,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4580000042915344,
+   0.210999995470047
+  ]
+ },
+ "akanehanagoi": {
+  "key": "akanehanagoi",
+  "length": 0.09,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.5149999856948853,
+   0.164000004529953
+  ]
+ },
+ "amadai": {
+  "key": "amadai",
+  "length": 0.35,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.46299999952316284,
+   0.17900000512599945
+  ]
+ },
+ "bora": {
+  "key": "bora",
+  "length": 0.45,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.335999995470047,
+   0.1589999943971634
+  ]
+ },
+ "budai": {
+  "key": "budai",
+  "length": 0.4,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5180000066757202,
+   0.20600000023841858
+  ]
+ },
+ "chibidai": {
+  "key": "chibidai",
+  "length": 0.2,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.7020000219345093,
+   0.41499999165534973
+  ]
+ },
+ "chinanago": {
+  "key": "chinanago",
+  "length": 0.35,
+  "frequency": 1.0,
+  "amp": 0.9,
+  "wave": 0.62,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.9890000224113464,
+   0.04600000008940697,
+   0.08699999749660492
+  ]
+ },
+ "debasuzume": {
+  "key": "debasuzume",
+  "length": 0.07,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5360000133514404,
+   0.19200000166893005
+  ]
+ },
+ "fueyakko": {
+  "key": "fueyakko",
+  "length": 0.18,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5609999895095825,
+   0.17399999499320984
+  ]
+ },
+ "gonzui": {
+  "key": "gonzui",
+  "length": 0.13,
+  "frequency": 2.2,
+  "amp": 0.9,
+  "wave": 0.7,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.9929999709129333,
+   0.24400000274181366,
+   0.14800000190734863
+  ]
+ },
+ "harisenbon": {
+  "key": "harisenbon",
+  "length": 0.25,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.3709999918937683,
+   0.3009999990463257
+  ]
+ },
+ "hatahata": {
+  "key": "hatahata",
+  "length": 0.18,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.42500001192092896,
+   0.15600000321865082
+  ]
+ },
+ "hatatate": {
+  "key": "hatatate",
+  "length": 0.07,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.5740000009536743,
+   0.14399999380111694
+  ]
+ },
+ "hirame": {
+  "key": "hirame",
+  "length": 0.55,
+  "frequency": 1.0,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.06199999898672104,
+   0.5350000262260437
+  ]
+ },
+ "hokke": {
+  "key": "hokke",
+  "length": 0.35,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3319999873638153,
+   0.1550000011920929
+  ]
+ },
+ "honsomewake": {
+  "key": "honsomewake",
+  "length": 0.1,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.29499998688697815,
+   0.15399999916553497
+  ]
+ },
+ "houbou": {
+  "key": "houbou",
+  "length": 0.35,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5149999856948853,
+   0.23600000143051147
+  ]
+ },
+ "ikanago": {
+  "key": "ikanago",
+  "length": 0.12,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.11299999803304672,
+   0.10499999672174454
+  ]
+ },
+ "ishidai": {
+  "key": "ishidai",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5379999876022339,
+   0.21799999475479126
+  ]
+ },
+ "ishigakidai": {
+  "key": "ishigakidai",
+  "length": 0.4,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5709999799728394,
+   0.22200000286102295
+  ]
+ },
+ "itoyori": {
+  "key": "itoyori",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4300000071525574,
+   0.15399999916553497
+  ]
+ },
+ "kagokakidai": {
+  "key": "kagokakidai",
+  "length": 0.14,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.6060000061988831,
+   0.20100000500679016
+  ]
+ },
+ "kakurekumanomi": {
+  "key": "kakurekumanomi",
+  "length": 0.08,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.5590000152587891,
+   0.2290000021457672
+  ]
+ },
+ "kanpachi": {
+  "key": "kanpachi",
+  "length": 0.55,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3919999897480011,
+   0.16599999368190765
+  ]
+ },
+ "katakuchi": {
+  "key": "katakuchi",
+  "length": 0.13,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.2840000092983246,
+   0.16099999845027924
+  ]
+ },
+ "katsuo": {
+  "key": "katsuo",
+  "length": 0.5,
+  "frequency": 1.6,
+  "amp": 0.6,
+  "wave": 1.2,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.39399999380111694,
+   0.2070000022649765
+  ]
+ },
+ "kawahagi": {
+  "key": "kawahagi",
+  "length": 0.22,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.5540000200271606,
+   0.19699999690055847
+  ]
+ },
+ "kibinago": {
+  "key": "kibinago",
+  "length": 0.09,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.22200000286102295,
+   0.14499999582767487
+  ]
+ },
+ "kiirohagi": {
+  "key": "kiirohagi",
+  "length": 0.18,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.6740000247955322,
+   0.19599999487400055
+  ]
+ },
+ "kijihata": {
+  "key": "kijihata",
+  "length": 0.3,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.45500001311302185,
+   0.2070000022649765
+  ]
+ },
+ "kinmedai": {
+  "key": "kinmedai",
+  "length": 0.35,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5429999828338623,
+   0.1809999942779541
+  ]
+ },
+ "kobudai": {
+  "key": "kobudai",
+  "length": 0.7,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.492000013589859,
+   0.20499999821186066
+  ]
+ },
+ "konoshiro": {
+  "key": "konoshiro",
+  "length": 0.22,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4099999964237213,
+   0.1589999943971634
+  ]
+ },
+ "kue": {
+  "key": "kue",
+  "length": 0.6,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.46000000834465027,
+   0.1899999976158142
+  ]
+ },
+ "kuromaguro": {
+  "key": "kuromaguro",
+  "length": 0.9,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.38199999928474426,
+   0.2160000056028366
+  ]
+ },
+ "kuromutsu": {
+  "key": "kuromutsu",
+  "length": 0.4,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4569999873638153,
+   0.16500000655651093
+  ]
+ },
+ "kusafugu": {
+  "key": "kusafugu",
+  "length": 0.13,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.3149999976158142,
+   0.25
+  ]
+ },
+ "kyusen": {
+  "key": "kyusen",
+  "length": 0.22,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3499999940395355,
+   0.1720000058412552
+  ]
+ },
+ "maanago": {
+  "key": "maanago",
+  "length": 0.5,
+  "frequency": 1.0,
+  "amp": 0.9,
+  "wave": 0.62,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.0820000022649765,
+   0.1120000034570694
+  ]
+ },
+ "madara": {
+  "key": "madara",
+  "length": 0.7,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.39899998903274536,
+   0.19099999964237213
+  ]
+ },
+ "mahata": {
+  "key": "mahata",
+  "length": 0.5,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.49300000071525574,
+   0.20600000023841858
+  ]
+ },
+ "mahaze": {
+  "key": "mahaze",
+  "length": 0.16,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3190000057220459,
+   0.19099999964237213
+  ]
+ },
+ "maiwashi": {
+  "key": "maiwashi",
+  "length": 0.2,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3319999873638153,
+   0.1770000010728836
+  ]
+ },
+ "makogarei": {
+  "key": "makogarei",
+  "length": 0.35,
+  "frequency": 1.0,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.06300000101327896,
+   0.49900001287460327
+  ]
+ },
+ "managatsuo": {
+  "key": "managatsuo",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.6190000176429749,
+   0.1889999955892563
+  ]
+ },
+ "mandarin": {
+  "key": "mandarin",
+  "length": 0.06,
+  "frequency": 2.0,
+  "amp": 0.7,
+  "wave": 0.9,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5460000038146973,
+   0.17000000178813934
+  ]
+ },
+ "matoudai": {
+  "key": "matoudai",
+  "length": 0.35,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.6079999804496765,
+   0.17000000178813934
+  ]
+ },
+ "minokasago": {
+  "key": "minokasago",
+  "length": 0.3,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5669999718666077,
+   0.1889999955892563
+  ]
+ },
+ "mongara": {
+  "key": "mongara",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.9879999756813049,
+   0.5180000066757202,
+   0.2280000001192093
+  ]
+ },
+ "nanyouhagi": {
+  "key": "nanyouhagi",
+  "length": 0.25,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5090000033378601,
+   0.1940000057220459
+  ]
+ },
+ "napoleon": {
+  "key": "napoleon",
+  "length": 0.75,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.550000011920929,
+   0.22499999403953552
+  ]
+ },
+ "nenbutsu": {
+  "key": "nenbutsu",
+  "length": 0.1,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5040000081062317,
+   0.17499999701976776
+  ]
+ },
+ "nishikianago": {
+  "key": "nishikianago",
+  "length": 0.35,
+  "frequency": 1.0,
+  "amp": 0.9,
+  "wave": 0.62,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.9890000224113464,
+   0.04600000008940697,
+   0.08699999749660492
+  ]
+ },
+ "nishin": {
+  "key": "nishin",
+  "length": 0.28,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.335999995470047,
+   0.1599999964237213
+  ]
+ },
+ "nodoguro": {
+  "key": "nodoguro",
+  "length": 0.25,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.46399998664855957,
+   0.17000000178813934
+  ]
+ },
+ "royalgramma": {
+  "key": "royalgramma",
+  "length": 0.07,
+  "frequency": 1.8,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.503000020980835,
+   0.17900000512599945
+  ]
+ },
+ "rurisuzume": {
+  "key": "rurisuzume",
+  "length": 0.07,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5379999876022339,
+   0.19599999487400055
+  ]
+ },
+ "sanma": {
+  "key": "sanma",
+  "length": 0.3,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.17299999296665192,
+   0.11299999803304672
+  ]
+ },
+ "sayori": {
+  "key": "sayori",
+  "length": 0.3,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.1720000058412552,
+   0.1080000028014183
+  ]
+ },
+ "shiira": {
+  "key": "shiira",
+  "length": 0.6,
+  "frequency": 2.2,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3580000102519989,
+   0.125
+  ]
+ },
+ "shimaaji": {
+  "key": "shimaaji",
+  "length": 0.4,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.40799999237060547,
+   0.17299999296665192
+  ]
+ },
+ "shirogisu": {
+  "key": "shirogisu",
+  "length": 0.2,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.32899999618530273,
+   0.16500000655651093
+  ]
+ },
+ "shiroguchi": {
+  "key": "shiroguchi",
+  "length": 0.35,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.4779999852180481,
+   0.16200000047683716
+  ]
+ },
+ "shirozake": {
+  "key": "shirozake",
+  "length": 0.65,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3630000054836273,
+   0.1599999964237213
+  ]
+ },
+ "shishamo": {
+  "key": "shishamo",
+  "length": 0.14,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.3199999928474426,
+   0.14499999582767487
+  ]
+ },
+ "somewake": {
+  "key": "somewake",
+  "length": 0.12,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.6159999966621399,
+   0.20900000631809235
+  ]
+ },
+ "suketoudara": {
+  "key": "suketoudara",
+  "length": 0.45,
+  "frequency": 2.4,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.31200000643730164,
+   0.14000000059604645
+  ]
+ },
+ "suzuki": {
+  "key": "suzuki",
+  "length": 0.6,
+  "frequency": 1.4,
+  "amp": 0.75,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.38999998569488525,
+   0.16200000047683716
+  ]
+ },
+ "suzumedai": {
+  "key": "suzumedai",
+  "length": 0.1,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5540000200271606,
+   0.20000000298023224
+  ]
+ },
+ "tatejima": {
+  "key": "tatejima",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.5899999737739563,
+   0.21899999678134918
+  ]
+ },
+ "tatsunootoshigo": {
+  "key": "tatsunootoshigo",
+  "length": 0.1,
+  "frequency": 1.0,
+  "amp": 0.3,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.4909999966621399,
+   0.996999979019165,
+   0.14499999582767487
+  ]
+ },
+ "togecho": {
+  "key": "togecho",
+  "length": 0.18,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.656000018119812,
+   0.19699999690055847
+  ]
+ },
+ "torafugu": {
+  "key": "torafugu",
+  "length": 0.35,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.32899999618530273,
+   0.2720000147819519
+  ]
+ },
+ "tsubameuo": {
+  "key": "tsubameuo",
+  "length": 0.4,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.003000020980835,
+   1.059000015258789,
+   0.27300000190734863
+  ]
+ },
+ "umazurahagi": {
+  "key": "umazurahagi",
+  "length": 0.28,
+  "frequency": 1.6,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.4650000035762787,
+   0.18400000035762787
+  ]
+ },
+ "unagi": {
+  "key": "unagi",
+  "length": 0.6,
+  "frequency": 1.0,
+  "amp": 0.9,
+  "wave": 0.62,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0,
+   0.08100000023841858,
+   0.10999999940395355
+  ]
+ },
+ "urumeiwashi": {
+  "key": "urumeiwashi",
+  "length": 0.22,
+  "frequency": 3.0,
+  "amp": 0.72,
+  "wave": 1.0,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   1.0019999742507935,
+   0.27000001072883606,
+   0.14800000190734863
+  ]
+ },
+ "utsubo": {
+  "key": "utsubo",
+  "length": 0.7,
+  "frequency": 1.0,
+  "amp": 0.9,
+  "wave": 0.62,
+  "flat": false,
+  "source": "nachat",
+  "bounds": [
+   0.9980000257492065,
+   0.12099999934434891,
+   0.05400000140070915
+  ]
+ },
+ "abyssobrotula_galatheae": {
+  "key": "abyssobrotula_galatheae",
+  "length": 0.15,
+  "frequency": 2.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0010000467300415,
+   0.35199999809265137,
+   0.28700000047683716
+  ]
+ },
+ "alepisaurus_ferox": {
+  "key": "alepisaurus_ferox",
+  "length": 1.5,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9980000257492065,
+   0.3540000021457672,
+   0.08399999886751175
+  ]
+ },
+ "anarhichas_lupus": {
+  "key": "anarhichas_lupus",
+  "length": 1.5,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3089999854564667,
+   0.16099999845027924
+  ]
+ },
+ "anoplogaster_cornuta": {
+  "key": "anoplogaster_cornuta",
+  "length": 0.18,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5600000023841858,
+   0.25600001215934753
+  ]
+ },
+ "argyropelecus_aculeatus": {
+  "key": "argyropelecus_aculeatus",
+  "length": 0.083,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9980000257492065,
+   0.8169999718666077,
+   0.26899999380111694
+  ]
+ },
+ "arothron_hispidus": {
+  "key": "arothron_hispidus",
+  "length": 0.5,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0,
+   0.4309999942779541,
+   0.33899998664855957
+  ]
+ },
+ "balistoides_conspicillum": {
+  "key": "balistoides_conspicillum",
+  "length": 0.5,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5839999914169312,
+   0.24300000071525574
+  ]
+ },
+ "bathypterois_grallator": {
+  "key": "bathypterois_grallator",
+  "length": 0.3,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0049999952316284,
+   0.7799999713897705,
+   0.07199999690055847
+  ]
+ },
+ "beryx_decadactylus": {
+  "key": "beryx_decadactylus",
+  "length": 0.35,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.6200000047683716,
+   0.30399999022483826
+  ]
+ },
+ "caranx_ignobilis": {
+  "key": "caranx_ignobilis",
+  "length": 1,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5329999923706055,
+   0.20800000429153442
+  ]
+ },
+ "carcharodon_carcharias": {
+  "key": "carcharodon_carcharias",
+  "length": 6.4,
+  "frequency": 0.75,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.42399999499320984,
+   0.19900000095367432
+  ]
+ },
+ "chaetodon_auriga": {
+  "key": "chaetodon_auriga",
+  "length": 0.25,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9200000166893005,
+   0.5809999704360962,
+   0.20600000023841858
+  ]
+ },
+ "chauliodus_sloani": {
+  "key": "chauliodus_sloani",
+  "length": 0.35,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.48399999737739563,
+   0.13699999451637268
+  ]
+ },
+ "cheilinus_undulatus": {
+  "key": "cheilinus_undulatus",
+  "length": 0.6,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.460999995470047,
+   0.27399998903274536
+  ]
+ },
+ "chimaera_monstrosa": {
+  "key": "chimaera_monstrosa",
+  "length": 1.5,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.49900001287460327,
+   0.08799999952316284
+  ]
+ },
+ "chlamydoselachus_anguineus": {
+  "key": "chlamydoselachus_anguineus",
+  "length": 2,
+  "frequency": 0.9,
+  "amp": 0.5,
+  "wave": 0.55,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9959999918937683,
+   0.28299999237060547,
+   0.11400000005960464
+  ]
+ },
+ "clupea_harengus": {
+  "key": "clupea_harengus",
+  "length": 0.3,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.32899999618530273,
+   0.19599999487400055
+  ]
+ },
+ "coryphaena_hippurus": {
+  "key": "coryphaena_hippurus",
+  "length": 1,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3370000123977661,
+   0.10499999672174454
+  ]
+ },
+ "coryphaenoides_armatus": {
+  "key": "coryphaenoides_armatus",
+  "length": 1.02,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.3400000035762787,
+   0.13699999451637268
+  ]
+ },
+ "dicentrarchus_labrax": {
+  "key": "dicentrarchus_labrax",
+  "length": 0.5,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3659999966621399,
+   0.19200000166893005
+  ]
+ },
+ "diodon_holocanthus": {
+  "key": "diodon_holocanthus",
+  "length": 0.15,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3869999945163727,
+   0.35499998927116394
+  ]
+ },
+ "epinephelus_lanceolatus": {
+  "key": "epinephelus_lanceolatus",
+  "length": 1.9,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.38499999046325684,
+   0.2590000033378601
+  ]
+ },
+ "exocoetus_volitans": {
+  "key": "exocoetus_volitans",
+  "length": 0.2,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5130000114440918,
+   0.22699999809265137
+  ]
+ },
+ "gadus_morhua": {
+  "key": "gadus_morhua",
+  "length": 1,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3479999899864197,
+   0.14100000262260437
+  ]
+ },
+ "galeocerdo_cuvier": {
+  "key": "galeocerdo_cuvier",
+  "length": 5,
+  "frequency": 0.75,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.328000009059906,
+   0.164000004529953
+  ]
+ },
+ "heterodontus_portusjacksoni": {
+  "key": "heterodontus_portusjacksoni",
+  "length": 1,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.44699999690055847,
+   0.19200000166893005
+  ]
+ },
+ "himantolophus_groenlandicus": {
+  "key": "himantolophus_groenlandicus",
+  "length": 0.04,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0049999952316284,
+   0.6200000047683716,
+   0.4350000023841858
+  ]
+ },
+ "hippocampus_kuda": {
+  "key": "hippocampus_kuda",
+  "length": 0.3,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5049999952316284,
+   0.16099999845027924
+  ]
+ },
+ "hippoglossus_hippoglossus": {
+  "key": "hippoglossus_hippoglossus",
+  "length": 4.7,
+  "frequency": 1,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.07500000298023224,
+   0.47099998593330383
+  ]
+ },
+ "hoplostethus_atlanticus": {
+  "key": "hoplostethus_atlanticus",
+  "length": 0.4,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5789999961853027,
+   0.22200000286102295
+  ]
+ },
+ "ipnops_murrayi": {
+  "key": "ipnops_murrayi",
+  "length": 0.1,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.2639999985694885,
+   0.15700000524520874
+  ]
+ },
+ "istiophorus_platypterus": {
+  "key": "istiophorus_platypterus",
+  "length": 2.7,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9160000085830688,
+   0.40400001406669617,
+   0.11900000274181366
+  ]
+ },
+ "katsuwonus_pelamis": {
+  "key": "katsuwonus_pelamis",
+  "length": 0.8,
+  "frequency": 1.3,
+  "amp": 0.6,
+  "wave": 1.2,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.4650000035762787,
+   0.2199999988079071
+  ]
+ },
+ "lampris_guttatus": {
+  "key": "lampris_guttatus",
+  "length": 1.005,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.8970000147819519,
+   0.2980000078678131
+  ]
+ },
+ "latimeria_chalumnae": {
+  "key": "latimeria_chalumnae",
+  "length": 1.68,
+  "frequency": 0.95,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.46799999475479126,
+   0.1850000023841858
+  ]
+ },
+ "lophius_piscatorius": {
+  "key": "lophius_piscatorius",
+  "length": 1,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5920000076293945,
+   0.33799999952316284
+  ]
+ },
+ "lutjanus_kasmira": {
+  "key": "lutjanus_kasmira",
+  "length": 0.25,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5090000033378601,
+   0.25
+  ]
+ },
+ "macropinna_microstoma": {
+  "key": "macropinna_microstoma",
+  "length": 0.15,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5699999928474426,
+   0.28299999237060547
+  ]
+ },
+ "makaira_nigricans": {
+  "key": "makaira_nigricans",
+  "length": 2.9,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3409999907016754,
+   0.10400000214576721
+  ]
+ },
+ "malacosteus_niger": {
+  "key": "malacosteus_niger",
+  "length": 0.256,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.23899999260902405,
+   0.16599999368190765
+  ]
+ },
+ "mitsukurina_owstoni": {
+  "key": "mitsukurina_owstoni",
+  "length": 2,
+  "frequency": 0.95,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.3409999907016754,
+   0.08900000154972076
+  ]
+ },
+ "mobula_birostris": {
+  "key": "mobula_birostris",
+  "length": 4.5,
+  "frequency": 0.5,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "world",
+  "bounds": [
+   0.9890000224113464,
+   0.16300000250339508,
+   1.24399995803833
+  ]
+ },
+ "mola_mola": {
+  "key": "mola_mola",
+  "length": 3.33,
+  "frequency": 0.75,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0,
+   1.0640000104904175,
+   0.2290000021457672
+  ]
+ },
+ "mustelus_mustelus": {
+  "key": "mustelus_mustelus",
+  "length": 1,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.28299999237060547,
+   0.06700000166893005
+  ]
+ },
+ "myctophum_punctatum": {
+  "key": "myctophum_punctatum",
+  "length": 0.11,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003999948501587,
+   0.35499998927116394,
+   0.09600000083446503
+  ]
+ },
+ "odonus_niger": {
+  "key": "odonus_niger",
+  "length": 0.3,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9359999895095825,
+   0.5690000057220459,
+   0.1469999998807907
+  ]
+ },
+ "opisthoproctus_soleatus": {
+  "key": "opisthoproctus_soleatus",
+  "length": 0.105,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5410000085830688,
+   0.22599999606609344
+  ]
+ },
+ "ostracion_cubicum": {
+  "key": "ostracion_cubicum",
+  "length": 0.45,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.37599998712539673,
+   0.25
+  ]
+ },
+ "pagrus_major": {
+  "key": "pagrus_major",
+  "length": 0.3,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.550000011920929,
+   0.27300000190734863
+  ]
+ },
+ "paracanthurus_hepatus": {
+  "key": "paracanthurus_hepatus",
+  "length": 0.31,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5139999985694885,
+   0.20800000429153442
+  ]
+ },
+ "platax_teira": {
+  "key": "platax_teira",
+  "length": 0.7,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.9789999723434448,
+   0.3230000138282776
+  ]
+ },
+ "pomacanthus_imperator": {
+  "key": "pomacanthus_imperator",
+  "length": 0.4,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5270000100135803,
+   0.19900000095367432
+  ]
+ },
+ "prionace_glauca": {
+  "key": "prionace_glauca",
+  "length": 3.35,
+  "frequency": 0.75,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.41200000047683716,
+   0.13600000739097595
+  ]
+ },
+ "psychrolutes_marcidus": {
+  "key": "psychrolutes_marcidus",
+  "length": 0.3,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5609999895095825,
+   0.31200000643730164
+  ]
+ },
+ "pterois_volitans": {
+  "key": "pterois_volitans",
+  "length": 0.457,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.996999979019165,
+   0.6830000281333923,
+   0.29499998688697815
+  ]
+ },
+ "pygoplites_diacanthus": {
+  "key": "pygoplites_diacanthus",
+  "length": 0.25,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5080000162124634,
+   0.21899999678134918
+  ]
+ },
+ "rachycentron_canadum": {
+  "key": "rachycentron_canadum",
+  "length": 1.1,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3199999928474426,
+   0.15399999916553497
+  ]
+ },
+ "raja_clavata": {
+  "key": "raja_clavata",
+  "length": 0.85,
+  "frequency": 0.8,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "world",
+  "bounds": [
+   0.996999979019165,
+   0.07800000160932541,
+   0.5569999814033508
+  ]
+ },
+ "regalecus_glesne": {
+  "key": "regalecus_glesne",
+  "length": 3,
+  "frequency": 0.9,
+  "amp": 0.5,
+  "wave": 0.55,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.35600000619888306,
+   0.04500000178813934
+  ]
+ },
+ "rhincodon_typus": {
+  "key": "rhincodon_typus",
+  "length": 10,
+  "frequency": 0.75,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.4359999895095825,
+   0.1340000033378601
+  ]
+ },
+ "sardina_pilchardus": {
+  "key": "sardina_pilchardus",
+  "length": 0.2,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.3370000123977661,
+   0.18000000715255737
+  ]
+ },
+ "scomber_scombrus": {
+  "key": "scomber_scombrus",
+  "length": 0.3,
+  "frequency": 1.6,
+  "amp": 0.6,
+  "wave": 1.2,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.33799999952316284,
+   0.1850000023841858
+  ]
+ },
+ "scophthalmus_maximus": {
+  "key": "scophthalmus_maximus",
+  "length": 0.5,
+  "frequency": 1,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.11999999731779099,
+   0.75
+  ]
+ },
+ "sebastes_norvegicus": {
+  "key": "sebastes_norvegicus",
+  "length": 0.45,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9950000047683716,
+   0.5809999704360962,
+   0.17399999499320984
+  ]
+ },
+ "sparus_aurata": {
+  "key": "sparus_aurata",
+  "length": 0.35,
+  "frequency": 1.7,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5569999814033508,
+   0.2840000092983246
+  ]
+ },
+ "sphyraena_barracuda": {
+  "key": "sphyraena_barracuda",
+  "length": 1.4,
+  "frequency": 1.3,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.25,
+   0.125
+  ]
+ },
+ "sphyrna_mokarran": {
+  "key": "sphyrna_mokarran",
+  "length": 3.7,
+  "frequency": 0.75,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.4390000104904175,
+   0.09799999743700027
+  ]
+ },
+ "stomias_boa": {
+  "key": "stomias_boa",
+  "length": 0.322,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.2630000114440918,
+   0.1120000034570694
+  ]
+ },
+ "synchiropus_splendidus": {
+  "key": "synchiropus_splendidus",
+  "length": 0.07,
+  "frequency": 3,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   0.9980000257492065,
+   0.5099999904632568,
+   0.20499999821186066
+  ]
+ },
+ "takifugu_rubripes": {
+  "key": "takifugu_rubripes",
+  "length": 0.4,
+  "frequency": 1.2,
+  "amp": 0.55,
+  "wave": 0.9,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0010000467300415,
+   0.3499999940395355,
+   0.2549999952316284
+  ]
+ },
+ "thunnus_albacares": {
+  "key": "thunnus_albacares",
+  "length": 1.5,
+  "frequency": 0.95,
+  "amp": 0.6,
+  "wave": 1.2,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.4230000078678131,
+   0.20499999821186066
+  ]
+ },
+ "torpedo_marmorata": {
+  "key": "torpedo_marmorata",
+  "length": 0.6,
+  "frequency": 0.8,
+  "amp": 0.55,
+  "wave": 0.75,
+  "flat": true,
+  "source": "world",
+  "bounds": [
+   1.0,
+   0.08299999684095383,
+   0.5960000157356262
+  ]
+ },
+ "xiphias_gladius": {
+  "key": "xiphias_gladius",
+  "length": 3,
+  "frequency": 0.75,
+  "amp": 0.7,
+  "wave": 1.1,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.32499998807907104,
+   0.15299999713897705
+  ]
+ },
+ "zanclus_cornutus": {
+  "key": "zanclus_cornutus",
+  "length": 0.21,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.003000020980835,
+   0.5630000233650208,
+   0.1979999989271164
+  ]
+ },
+ "zebrasoma_flavescens": {
+  "key": "zebrasoma_flavescens",
+  "length": 0.2,
+  "frequency": 2.2,
+  "amp": 0.7,
+  "wave": 0.95,
+  "flat": false,
+  "source": "world",
+  "bounds": [
+   1.0019999742507935,
+   0.5680000185966492,
+   0.23800000548362732
+  ]
+ }
+}

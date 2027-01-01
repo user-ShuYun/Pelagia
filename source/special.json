@@ -1,0 +1,317 @@
+{
+ "rhincodon_typus": {
+  "english": "Whale shark",
+  "frequency": 0.34,
+  "amp": 0.72,
+  "wave": 1.3,
+  "flat": false,
+  "skin": 1,
+  "model": "anatomy_rhincodon_typus"
+ },
+ "sphyrna_mokarran": {
+  "english": "Great hammerhead",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 2,
+  "model": "anatomy_sphyrna_mokarran"
+ },
+ "carcharodon_carcharias": {
+  "english": "Great white shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 3,
+  "model": "anatomy_carcharodon_carcharias"
+ },
+ "galeocerdo_cuvier": {
+  "english": "Tiger shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 4,
+  "model": "anatomy_galeocerdo_cuvier"
+ },
+ "prionace_glauca": {
+  "english": "Blue shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 5,
+  "model": "anatomy_prionace_glauca"
+ },
+ "carcharhinus_longimanus": {
+  "english": "Oceanic whitetip shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 6,
+  "model": "anatomy_carcharhinus_longimanus"
+ },
+ "carcharhinus_melanopterus": {
+  "english": "Blacktip reef shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 7,
+  "model": "anatomy_carcharhinus_melanopterus"
+ },
+ "negaprion_brevirostris": {
+  "english": "Lemon shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 8,
+  "model": "anatomy_negaprion_brevirostris"
+ },
+ "carcharhinus_amblyrhynchos": {
+  "english": "Grey reef shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 9,
+  "model": "anatomy_carcharhinus_amblyrhynchos"
+ },
+ "isurus_oxyrinchus": {
+  "english": "Shortfin mako shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 10,
+  "model": "anatomy_isurus_oxyrinchus"
+ },
+ "triaenodon_obesus": {
+  "english": "Whitetip reef shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 11,
+  "model": "anatomy_triaenodon_obesus"
+ },
+ "stegostoma_tigrinum": {
+  "english": "Zebra shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 12,
+  "model": "anatomy_stegostoma_tigrinum"
+ },
+ "ginglymostoma_cirratum": {
+  "english": "Nurse shark",
+  "frequency": 0.48,
+  "amp": 0.93,
+  "wave": 1.12,
+  "flat": false,
+  "skin": 13,
+  "model": "anatomy_ginglymostoma_cirratum"
+ },
+ "mobula_birostris": {
+  "english": "Giant oceanic manta ray",
+  "frequency": 0.26,
+  "amp": 0.89,
+  "wave": 1.25,
+  "flat": true,
+  "skin": 16,
+  "model": "anatomy_mobula_birostris"
+ },
+ "aetobatus_narinari": {
+  "english": "Spotted eagle ray",
+  "frequency": 0.48,
+  "amp": 0.89,
+  "wave": 1.25,
+  "flat": true,
+  "skin": 17,
+  "model": "anatomy_aetobatus_narinari"
+ },
+ "taeniura_lymma": {
+  "english": "Bluespotted ribbontail ray",
+  "frequency": 0.48,
+  "amp": 0.89,
+  "wave": 1.25,
+  "flat": true,
+  "skin": 18,
+  "model": "anatomy_taeniura_lymma"
+ },
+ "mobula_alfredi": {
+  "english": "Reef manta ray",
+  "frequency": 0.26,
+  "amp": 0.89,
+  "wave": 1.25,
+  "flat": true,
+  "skin": 19,
+  "model": "anatomy_mobula_alfredi"
+ },
+ "megaptera_novaeangliae": {
+  "english": "Humpback whale",
+  "frequency": 0.217,
+  "amp": 0.724,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 20,
+  "model": "anatomy_megaptera_novaeangliae"
+ },
+ "orcinus_orca": {
+  "english": "Orca",
+  "frequency": 0.37,
+  "amp": 0.957,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 21,
+  "model": "anatomy_orcinus_orca"
+ },
+ "tursiops_truncatus": {
+  "english": "Common bottlenose dolphin",
+  "frequency": 0.576,
+  "amp": 0.957,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 22,
+  "model": "anatomy_tursiops_truncatus"
+ },
+ "delphinus_delphis": {
+  "english": "Short-beaked common dolphin",
+  "frequency": 0.576,
+  "amp": 0.957,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 23,
+  "model": "anatomy_delphinus_delphis"
+ },
+ "stenella_attenuata": {
+  "english": "Pantropical spotted dolphin",
+  "frequency": 0.576,
+  "amp": 0.957,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 24,
+  "model": "anatomy_stenella_attenuata"
+ },
+ "balaenoptera_musculus": {
+  "english": "Blue whale",
+  "frequency": 0.217,
+  "amp": 0.724,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 25,
+  "model": "anatomy_balaenoptera_musculus"
+ },
+ "lagenorhynchus_obliquidens": {
+  "english": "Pacific white-sided dolphin",
+  "frequency": 0.576,
+  "amp": 0.957,
+  "wave": 1.52,
+  "flat": false,
+  "skin": 26,
+  "model": "anatomy_lagenorhynchus_obliquidens"
+ },
+ "chelonia_mydas": {
+  "english": "Green sea turtle",
+  "frequency": 0.414,
+  "amp": 0.73,
+  "wave": 1.38,
+  "flat": true,
+  "skin": 30,
+  "model": "anatomy_chelonia_mydas"
+ },
+ "eretmochelys_imbricata": {
+  "english": "Hawksbill sea turtle",
+  "frequency": 0.414,
+  "amp": 0.73,
+  "wave": 1.38,
+  "flat": true,
+  "skin": 31,
+  "model": "anatomy_eretmochelys_imbricata"
+ },
+ "caretta_caretta": {
+  "english": "Loggerhead sea turtle",
+  "frequency": 0.414,
+  "amp": 0.73,
+  "wave": 1.38,
+  "flat": true,
+  "skin": 32,
+  "model": "anatomy_caretta_caretta"
+ },
+ "dermochelys_coriacea": {
+  "english": "Leatherback sea turtle",
+  "frequency": 0.277,
+  "amp": 0.73,
+  "wave": 1.38,
+  "flat": true,
+  "skin": 33,
+  "model": "anatomy_dermochelys_coriacea"
+ },
+ "aurelia_aurita": {
+  "english": "Moon jelly",
+  "frequency": 0.61,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 40,
+  "model": "anatomy_aurelia_aurita"
+ },
+ "chrysaora_fuscescens": {
+  "english": "Pacific sea nettle",
+  "frequency": 0.37,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 41,
+  "model": "anatomy_chrysaora_fuscescens"
+ },
+ "aequorea_victoria": {
+  "english": "Crystal jelly",
+  "frequency": 0.58,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 42,
+  "model": "anatomy_aequorea_victoria"
+ },
+ "phacellophora_camtschatica": {
+  "english": "Egg-yolk jelly",
+  "frequency": 0.47,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 43,
+  "model": "anatomy_phacellophora_camtschatica"
+ },
+ "atolla_wyvillei": {
+  "english": "Crown jelly",
+  "frequency": 0.58,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 44,
+  "model": "anatomy_atolla_wyvillei"
+ },
+ "stygiomedusa_gigantea": {
+  "english": "Giant phantom jelly",
+  "frequency": 0.166,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 45,
+  "model": "anatomy_stygiomedusa_gigantea"
+ },
+ "tiburonia_granrojo": {
+  "english": "Big red jelly",
+  "frequency": 0.239,
+  "amp": 0.84,
+  "wave": 1.0,
+  "flat": false,
+  "skin": 46,
+  "model": "anatomy_tiburonia_granrojo"
+ }
+}

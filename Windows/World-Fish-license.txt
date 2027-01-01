@@ -1,0 +1,5 @@
+# Licences
+
+Made with the fish-kit method by @nachat_dayo (https://x.com/nachat_dayo), CC0
+
+All files: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/

@@ -1,0 +1,884 @@
+{
+ "acanthurus_leucosternon": {
+  "english": "Powderblue surgeonfish",
+  "frequency": 2.322027972027972,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_leucosternon"
+ },
+ "acanthurus_lineatus": {
+  "english": "Lined surgeonfish",
+  "frequency": 2.208024691358025,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_lineatus"
+ },
+ "acanthurus_triostegus": {
+  "english": "Convict surgeonfish",
+  "frequency": 2.6311059907834107,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_triostegus"
+ },
+ "acanthurus_olivaceus": {
+  "english": "Orangeblotch surgeonfish",
+  "frequency": 2.1137362637362638,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_olivaceus"
+ },
+ "acanthurus_achilles": {
+  "english": "Achilles tang",
+  "frequency": 2.470967741935484,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_achilles"
+ },
+ "acanthurus_japonicus": {
+  "english": "Japanese surgeonfish",
+  "frequency": 2.6801435406698566,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_japonicus"
+ },
+ "acanthurus_sohal": {
+  "english": "Sohal surgeonfish",
+  "frequency": 2.0777486910994765,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_sohal"
+ },
+ "acanthurus_coeruleus": {
+  "english": "Atlantic blue tang",
+  "frequency": 2.346415770609319,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_acanthurus_coeruleus"
+ },
+ "zebrasoma_xanthurum": {
+  "english": "Purple tang",
+  "frequency": 2.6252293577981654,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_zebrasoma_xanthurum"
+ },
+ "zebrasoma_velifer": {
+  "english": "Sailfin tang",
+  "frequency": 2.1652492668621703,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_zebrasoma_velifer"
+ },
+ "zebrasoma_desjardinii": {
+  "english": "Desjardin's sailfin tang",
+  "frequency": 2.1511527377521618,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_zebrasoma_desjardinii"
+ },
+ "naso_lituratus": {
+  "english": "Orangespine unicornfish",
+  "frequency": 2.043266832917706,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_naso_lituratus"
+ },
+ "chaetodon_lunula": {
+  "english": "Raccoon butterflyfish",
+  "frequency": 2.7540404040404045,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_lunula"
+ },
+ "chaetodon_ornatissimus": {
+  "english": "Ornate butterflyfish",
+  "frequency": 2.885911602209945,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_ornatissimus"
+ },
+ "chaetodon_lunulatus": {
+  "english": "Redfin butterflyfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_lunulatus"
+ },
+ "chaetodon_kleinii": {
+  "english": "Klein's butterflyfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_kleinii"
+ },
+ "chaetodon_ephippium": {
+  "english": "Saddle butterflyfish",
+  "frequency": 2.4359375,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_ephippium"
+ },
+ "chaetodon_vagabundus": {
+  "english": "Vagabond butterflyfish",
+  "frequency": 2.733084577114428,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_vagabundus"
+ },
+ "chaetodon_melannotus": {
+  "english": "Blackback butterflyfish",
+  "frequency": 2.9949704142011835,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_melannotus"
+ },
+ "chaetodon_semilarvatus": {
+  "english": "Golden butterflyfish",
+  "frequency": 2.6079185520361996,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_semilarvatus"
+ },
+ "chaetodon_trifascialis": {
+  "english": "Chevron butterflyfish",
+  "frequency": 2.8608695652173917,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_trifascialis"
+ },
+ "chaetodon_capistratus": {
+  "english": "Foureye butterflyfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chaetodon_capistratus"
+ },
+ "chelmon_rostratus": {
+  "english": "Copperband butterflyfish",
+  "frequency": 2.712745098039216,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chelmon_rostratus"
+ },
+ "heniochus_acuminatus": {
+  "english": "Pennant coralfish",
+  "frequency": 2.538034188034188,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_heniochus_acuminatus"
+ },
+ "centropyge_loriculus": {
+  "english": "Flame angelfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_centropyge_loriculus"
+ },
+ "centropyge_bispinosa": {
+  "english": "Coral beauty",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_centropyge_bispinosa"
+ },
+ "centropyge_flavissima": {
+  "english": "Lemonpeel angelfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_centropyge_flavissima"
+ },
+ "centropyge_ferrugata": {
+  "english": "Rusty angelfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_centropyge_ferrugata"
+ },
+ "centropyge_argi": {
+  "english": "Cherubfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_centropyge_argi"
+ },
+ "pomacanthus_xanthometopon": {
+  "english": "Blueface angelfish",
+  "frequency": 2.0777486910994765,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pomacanthus_xanthometopon"
+ },
+ "pomacanthus_navarchus": {
+  "english": "Majestic angelfish",
+  "frequency": 2.3572463768115943,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pomacanthus_navarchus"
+ },
+ "pomacanthus_semicirculatus": {
+  "english": "Koran angelfish",
+  "frequency": 2.9117977528089893,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pomacanthus_semicirculatus"
+ },
+ "pomacanthus_paru": {
+  "english": "French angelfish",
+  "frequency": 2.124373259052925,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pomacanthus_paru"
+ },
+ "pomacanthus_annularis": {
+  "english": "Bluering angelfish",
+  "frequency": 2.1749258160237392,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pomacanthus_annularis"
+ },
+ "holacanthus_ciliaris": {
+  "english": "Queen angelfish",
+  "frequency": 2.0993261455525607,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_holacanthus_ciliaris"
+ },
+ "apolemichthys_trimaculatus": {
+  "english": "Threespot angelfish",
+  "frequency": 2.5431330472103006,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_apolemichthys_trimaculatus"
+ },
+ "amphiprion_clarkii": {
+  "english": "Clark's anemonefish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_clarkii"
+ },
+ "amphiprion_frenatus": {
+  "english": "Tomato clownfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_frenatus"
+ },
+ "amphiprion_polymnus": {
+  "english": "Saddleback anemonefish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_polymnus"
+ },
+ "amphiprion_melanopus": {
+  "english": "Cinnamon anemonefish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_melanopus"
+ },
+ "amphiprion_perideraion": {
+  "english": "Pink skunk clownfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_perideraion"
+ },
+ "amphiprion_sandaracinos": {
+  "english": "Orange skunk clownfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_sandaracinos"
+ },
+ "amphiprion_bicinctus": {
+  "english": "Twoband anemonefish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_bicinctus"
+ },
+ "amphiprion_sebae": {
+  "english": "Sebae anemonefish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_sebae"
+ },
+ "amphiprion_biaculeatus": {
+  "english": "Maroon clownfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_biaculeatus"
+ },
+ "amphiprion_percula": {
+  "english": "Orange clownfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_amphiprion_percula"
+ },
+ "dascyllus_aruanus": {
+  "english": "Humbug damselfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_dascyllus_aruanus"
+ },
+ "dascyllus_melanurus": {
+  "english": "Fourstripe damselfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_dascyllus_melanurus"
+ },
+ "dascyllus_trimaculatus": {
+  "english": "Threespot dascyllus",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_dascyllus_trimaculatus"
+ },
+ "dascyllus_carneus": {
+  "english": "Cloudy damselfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_dascyllus_carneus"
+ },
+ "chrysiptera_parasema": {
+  "english": "Yellowtail damselfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chrysiptera_parasema"
+ },
+ "chrysiptera_hemicyanea": {
+  "english": "Azure damselfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chrysiptera_hemicyanea"
+ },
+ "chrysiptera_taupou": {
+  "english": "Fiji blue devil",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chrysiptera_taupou"
+ },
+ "chromis_cyanea": {
+  "english": "Blue chromis",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chromis_cyanea"
+ },
+ "abudefduf_vaigiensis": {
+  "english": "Indo-Pacific sergeant",
+  "frequency": 2.877472527472528,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_abudefduf_vaigiensis"
+ },
+ "abudefduf_sexfasciatus": {
+  "english": "Scissortail sergeant",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_abudefduf_sexfasciatus"
+ },
+ "pseudocheilinus_hexataenia": {
+  "english": "Sixline wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pseudocheilinus_hexataenia"
+ },
+ "pseudocheilinus_octotaenia": {
+  "english": "Eightline wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pseudocheilinus_octotaenia"
+ },
+ "halichoeres_chrysus": {
+  "english": "Canary wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_halichoeres_chrysus"
+ },
+ "halichoeres_melanurus": {
+  "english": "Tailspot wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_halichoeres_melanurus"
+ },
+ "halichoeres_claudia": {
+  "english": "Christmas wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_halichoeres_claudia"
+ },
+ "thalassoma_lunare": {
+  "english": "Moon wrasse",
+  "frequency": 2.2988054607508532,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_thalassoma_lunare"
+ },
+ "thalassoma_bifasciatum": {
+  "english": "Bluehead wrasse",
+  "frequency": 2.726237623762376,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_thalassoma_bifasciatum"
+ },
+ "thalassoma_hardwicke": {
+  "english": "Sixbar wrasse",
+  "frequency": 2.9295454545454547,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_thalassoma_hardwicke"
+ },
+ "gomphosus_varius": {
+  "english": "Bird wrasse",
+  "frequency": 2.3758302583025834,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_gomphosus_varius"
+ },
+ "cirrhilabrus_solanorensis": {
+  "english": "Redheaded fairy wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_cirrhilabrus_solanorensis"
+ },
+ "coris_gaimard": {
+  "english": "Yellowtail coris",
+  "frequency": 2.216043613707165,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_coris_gaimard"
+ },
+ "macropharyngodon_meleagris": {
+  "english": "Leopard wrasse",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_macropharyngodon_meleagris"
+ },
+ "cephalopholis_miniata": {
+  "english": "Coral hind",
+  "frequency": 2.1465616045845275,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_cephalopholis_miniata"
+ },
+ "cephalopholis_argus": {
+  "english": "Peacock hind",
+  "frequency": 2.060997442455243,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_cephalopholis_argus"
+ },
+ "cephalopholis_formosa": {
+  "english": "Bluelined hind",
+  "frequency": 2.2381789137380195,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_cephalopholis_formosa"
+ },
+ "cephalopholis_sexmaculata": {
+  "english": "Sixblotch hind",
+  "frequency": 2.0973118279569896,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_cephalopholis_sexmaculata"
+ },
+ "plectropomus_leopardus": {
+  "english": "Leopard coralgrouper",
+  "frequency": 1.7976650563607086,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_plectropomus_leopardus"
+ },
+ "epinephelus_corallicola": {
+  "english": "Coral rockcod",
+  "frequency": 2.1534682080924856,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_epinephelus_corallicola"
+ },
+ "epinephelus_merra": {
+  "english": "Honeycomb grouper",
+  "frequency": 2.3536101083032492,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_epinephelus_merra"
+ },
+ "variola_louti": {
+  "english": "Yellowedge lyretail",
+  "frequency": 1.8343205574912893,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_variola_louti"
+ },
+ "scarus_frenatus": {
+  "english": "Bridled parrotfish",
+  "frequency": 2.072077922077922,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_scarus_frenatus"
+ },
+ "scarus_ghobban": {
+  "english": "Bluebarred parrotfish",
+  "frequency": 1.9402335456475586,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_scarus_ghobban"
+ },
+ "scarus_niger": {
+  "english": "Dusky parrotfish",
+  "frequency": 2.1823353293413175,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_scarus_niger"
+ },
+ "scarus_rubroviolaceus": {
+  "english": "Ember parrotfish",
+  "frequency": 1.8591575091575092,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_scarus_rubroviolaceus"
+ },
+ "chlorurus_sordidus": {
+  "english": "Daisy parrotfish",
+  "frequency": 2.172485207100592,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_chlorurus_sordidus"
+ },
+ "cetoscarus_ocellatus": {
+  "english": "Bicolour parrotfish",
+  "frequency": 2.311937716262976,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_cetoscarus_ocellatus"
+ },
+ "bolbometopon_muricatum": {
+  "english": "Green humphead parrotfish",
+  "frequency": 1.5872013651877135,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_bolbometopon_muricatum"
+ },
+ "sparisoma_viride": {
+  "english": "Stoplight parrotfish",
+  "frequency": 2.057379134860051,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_sparisoma_viride"
+ },
+ "pterapogon_kauderni": {
+  "english": "Banggai cardinalfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pterapogon_kauderni"
+ },
+ "sphaeramia_nematoptera": {
+  "english": "Pajama cardinalfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_sphaeramia_nematoptera"
+ },
+ "sphaeramia_orbicularis": {
+  "english": "Orbicular cardinalfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_sphaeramia_orbicularis"
+ },
+ "apogon_maculatus": {
+  "english": "Flame cardinalfish",
+  "frequency": 3.05,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_apogon_maculatus"
+ },
+ "siganus_vulpinus": {
+  "english": "Foxface rabbitfish",
+  "frequency": 2.538034188034188,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_siganus_vulpinus"
+ },
+ "siganus_unimaculatus": {
+  "english": "Onespot foxface",
+  "frequency": 2.790414507772021,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_siganus_unimaculatus"
+ },
+ "siganus_guttatus": {
+  "english": "Orange-spotted spinefoot",
+  "frequency": 2.221473354231975,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_siganus_guttatus"
+ },
+ "siganus_doliatus": {
+  "english": "Barred spinefoot",
+  "frequency": 2.5279661016949158,
+  "amp": 0.476,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_siganus_doliatus"
+ },
+ "odontanthias_borbonius": {
+  "english": "Blotchy anthias",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_odontanthias_borbonius"
+ },
+ "pseudanthias_tuka": {
+  "english": "Purple queen anthias",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pseudanthias_tuka"
+ },
+ "pyronotanthias_parvirostris": {
+  "english": "Sunset anthias",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pyronotanthias_parvirostris"
+ },
+ "pseudanthias_bartlettorum": {
+  "english": "Bartlett's anthias",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pseudanthias_bartlettorum"
+ },
+ "pseudanthias_squamipinnis": {
+  "english": "Lyretail anthias",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pseudanthias_squamipinnis"
+ },
+ "pseudanthias_pulcherrimus": {
+  "english": "Resplendent anthias",
+  "frequency": 3.05,
+  "amp": 0.629,
+  "wave": 1.054,
+  "flat": false,
+  "skin": 50,
+  "model": "garden_pseudanthias_pulcherrimus"
+ }
+}

@@ -1,0 +1,101 @@
+# Body plan, region, motion and in-game scale are independent from pigment functions.
+balistapus_undulatus 波纹鳞鲀 QC solo .291 trigger 1.03 青绿底色上有一排细长橙纹，向后倾斜到尾柄。/Orange-lined triggerfish
+balistes_capriscus 灰鳞鲀 DR pair .426 trigger 1.05 背鳍的第一根硬棘高高竖起，身上有浅灰色斑驳。/Grey triggerfish
+balistes_vetula 女王鳞鲀 NR solo .384 lyretrigger 1.07 两道弯曲蓝线越过眼前，颊下映着金黄色。/Queen triggerfish
+balistoides_viridescens 泰坦鳞鲀 CG solo .593 trigger 1.09 黑色唇缘很厚，背鳍和臀鳍有一圈深边。/Titan triggerfish
+melichthys_niger 黑鳞鲀 GF reef .345 lyretrigger .96 深色身躯与鳍交接的地方各有一条浅蓝细线。/Black triggerfish
+melichthys_vidua 粉尾鳞鲀 MR pair .314 trigger 1.01 靠近尾端的粉红色在斜阳下十分醒目。/Pinktail triggerfish
+pseudobalistes_fuscus 蓝线鳞鲀 GF pair .372 lyretrigger 1.01 棕褐色身躯上缀有细密曲折的蓝色花纹。/Blue triggerfish
+rhinecanthus_aculeatus 毕加索鳞鲀 BM pair .223 trigger .98 观察眼前交叉的蓝线，和斜向腹部的黑带。/Lagoon triggerfish
+rhinecanthus_rectangulus 斜带锉鳞鲀 MQ pair .231 trigger 1.02 深色楔形斑从面颊一路延伸到体侧。/Reef triggerfish
+sufflamen_bursa 白颊鳞鲀 BN pair .211 trigger 1.01 腮后有一道深色弧线，白色颊斑紧贴弧线前方。/Boomerang triggerfish
+xanthichthys_auromarginatus 蓝喉鳞鲀 FK pair .274 lyretrigger .91 体侧鳞列细密，蓝色下颌与黄色鳍缘相互映衬。/Bluethroat triggerfish
+xanthichthys_mento 十字纹鳞鲀 JK reef .283 lyretrigger .89 菱形小格遍布侧身，深粉色尾鳍很容易辨认。/Crosshatch triggerfish
+arothron_mappa 地图叉鼻鲀 CN solo .531 puffer 1.11 眼睛周围的细线向外发散，汇进迷宫般的纹路。/Map puffer
+arothron_nigropunctatus 黑斑叉鼻鲀 BR solo .291 puffer 1.07 在浅灰体色上，嘴边和眼周深色斑块格外明显。/Blackspotted puffer
+arothron_stellatus 星斑叉鼻鲀 EN solo .802 puffer .96 许多黑色斑点分布在灰白体侧，越靠腹面越稀疏。/Starry puffer
+arothron_manilensis 细纹叉鼻鲀 MB hover .247 puffer .91 浅色身上排列着一条条褐色细线。/Narrow-lined puffer
+canthigaster_valentini 黑鞍尖鼻鲀 QB pair .101 toby 1.03 黑色鞍斑从背部垂下，浅色腹侧散布小圆点。/Valentin's sharpnose puffer
+canthigaster_solandri 蓝点尖鼻鲀 CQ pair .108 toby .95 橙褐色体表布满亮蓝小点，背鳍基部有一只假眼。/Spotted sharpnose puffer
+canthigaster_coronata 冠纹尖鼻鲀 NQ hover .117 toby 1.02 背上几道深色鞍纹，每道都镶着蓝色细边。/Crowned puffer
+canthigaster_rostrata 尖吻河鲀 MR pair .104 toby .94 鼻端突出，背部棕黄，雪白腹面和几条蓝纹相接。/Caribbean sharpnose-puffer
+ostracion_meleagris 白点箱鲀 QN pair .204 trunk 1.03 在深色背甲上找白点，体侧另有一片蓝色。/Whitespotted boxfish
+ostracion_solorensis 索罗箱鲀 BN hover .119 trunk 1.04 黄色的多边形斑点排列得像一层蜂房。/Reticulate boxfish
+ostracion_whitleyi 惠氏箱鲀 CQ hover .172 trunk .96 坚硬的背甲布满亮点，尾鳍像一把小扇子。/Whitley's boxfish
+lactoria_cornuta 长角牛鱼 BM solo .272 cow 1.02 两根向前突出的长棘是最显眼的特征。/Longhorn cowfish
+lactoria_fornasini 斑点牛鱼 RN hover .183 cow .95 头角比较短，身体两侧有浅蓝色圆点。/Thornback cowfish
+lactophrys_triqueter 光滑三棱箱鲀 DR solo .246 trunk .91 侧面有密集白点，转身时能看清硬甲的棱角。/Smooth trunkfish
+mulloidichthys_flavolineatus 黄带拟羊鱼 BM school .254 goat .96 黄带中央卧着一块暗斑，先在沙地上方找它。/Yellowstripe goatfish
+mulloidichthys_vanicolensis 黄鳍拟羊鱼 GN school .293 goat 1.01 鱼群转身时，背鳍和尾鳍会连成金黄色的一片。/Yellowfin goatfish
+parupeneus_barberinus 条尾绯鲤 BQ pair .336 goat 1.05 眼后黑带直达体侧，尾柄上另有一枚黑点。/Dash-and-dot goatfish
+parupeneus_cyclostomus 圆口绯鲤 BG pair .384 goat 1.11 寻找尾柄上方的黄斑，眼睛周围还有几道蓝纹。/Goldsaddle goatfish
+parupeneus_bifasciatus 双带绯鲤 CM pair .291 goat 1.07 背上两道深色斑带之间有一段红色。/Doublebar goatfish
+parupeneus_indicus 印度绯鲤 BN reef .276 goat 1.02 侧面金斑与尾柄黑点之间留着一小片浅色。/Indian goatfish
+parupeneus_multifasciatus 多带绯鲤 CN reef .251 goat 1.05 砖红色背上有多道深色横带，颏下长有两根触须。/Manybar goatfish
+upeneus_tragula 条纹羊鱼 BR pair .213 goat .93 细暗线贯穿身体，尾鳍上下两叶都有深色条纹。/Freckled goatfish
+upeneus_moluccensis 金带羊鱼 MD reef .197 goat .92 贴近沙地留意一条细窄、清晰的金色侧带。/Goldband goatfish
+mullus_surmuletus 条纹羊鲱 EP reef .264 goat 1.09 粉红色的鳞片上带有几道微微发黄的细线。/Striped red mullet
+lutjanus_bohar 双斑笛鲷 GD hunter .642 snapper 1.06 红褐色的大型笛鲷，留意深色背部和浅色腹部的分界。/Two-spot red snapper
+lutjanus_quinquelineatus 五线笛鲷 CN school .249 snapper 1.03 数一数金黄体侧的蓝线，再找背鳍下方的黑斑。/Five-lined snapper
+lutjanus_bengalensis 孟加拉笛鲷 DQ school .224 snapper 1.07 蓝线下方仍是黄色，腹面没有明显细纹。/Bengal snapper
+lutjanus_rivulatus 波纹笛鲷 CG solo .581 snapper 1.12 看吻部和眼周，细蓝线弯曲成不规则的网纹。/Blubberlip snapper
+lutjanus_gibbus 驼背笛鲷 GN reef .354 snapper 1.16 高耸的背部与深红的叉形尾鳍形成特别的轮廓。/Humpback red snapper
+lutjanus_sebae 千年笛鲷 RD pair .468 snapper 1.21 白底上有几条砖红色宽带，一条斜穿眼睛。/Red emperor
+lutjanus_monostigma 单斑笛鲷 BN reef .328 snapper .97 银灰色身体上有一处黑点，各鳍微微发黄。/Onespot snapper
+lutjanus_fulvus 黑尾笛鲷 MQ reef .307 snapper .94 尾鳍像浸过墨，靠近可以看到细细的浅色边。/Blacktail snapper
+lutjanus_carponotatus 金线笛鲷 NR school .298 snapper 1.02 多道暖黄色窄线沿着鳞片延伸到尾柄。/Stripey snapper
+lutjanus_decussatus 棋盘笛鲷 DG pair .312 snapper .96 褐色横纹和纵向细线交叠，在背部形成棋盘。/Checkered snapper
+lutjanus_argentimaculatus 紫红笛鲷 ER hunter .628 snapper 1.03 暗红色的背鳍基部排列着一行短棘。/Mangrove red snapper
+macolor_niger 黑白笛鲷 CG reef .411 snapper 1.17 黑色鳍缘、银灰腹部，鱼体比同伴更高。/Black and white snapper
+myripristis_berndti 金鳍锯鳞鱼 CD reef .234 soldier 1.08 橙红色背鳍下有一双很大的圆眼睛。/Blotcheye soldierfish
+myripristis_murdjan 红锯鳞鱼 CN reef .197 soldier 1.05 鳃后深色弧带紧贴眼睛后方。/Pinecone soldierfish
+myripristis_vittata 条纹锯鳞鱼 DR reef .211 soldier .95 仔细看，银红色鳞列之间夹着细暗线。/Whitetip soldierfish
+myripristis_adusta 黑边锯鳞鱼 NR pair .278 soldier 1.04 在暗处看灰红色的鱼体和发黑的鳍缘。/Shadowfin soldierfish
+sargocentron_rubrum 红松球鱼 DE pair .226 squirrel 1.08 窄白线与红色鳞列相间，尾鳍边缘发红。/Redcoat squirrelfish
+sargocentron_spiniferum 长棘松球鱼 GN pair .394 squirrel 1.05 眼后有一道白色月牙，鳃盖下缘伸出长棘。/Sabre squirrelfish
+sargocentron_caudimaculatum 银斑松球鱼 CR reef .219 squirrel 1.04 尾柄上方那块亮银色斑很适合在阴影里辨认。/Silverspot squirrelfish
+neoniphon_sammara 点鳍松球鱼 DN reef .217 squirrel .92 第一背鳍前方点着一块醒目的黑斑。/Spotfin squirrelfish
+caranx_melampygus 蓝鳍鲹 GK hunter .729 jack 1.01 靠近蓝水，寻找蓝色各鳍和背部散布的黑点。/Bluefin trevally
+caranx_sexfasciatus 六带鲹 JK school .573 jack 1.04 大眼睛、陡峭额头，鳃盖后缘有一块黑斑。/Bigeye trevally
+caranx_crysos 蓝跑鲹 FG school .484 jack .92 背部的蓝绿色向下过渡为亮银色。/Blue runner
+carangoides_fulvoguttatus 黄斑鲹 RG reef .607 jack 1.03 背侧均匀地散布着橙黄色小斑点。/Yellowspotted trevally
+gnathanodon_speciosus 黄金鲹 BK reef .392 jack 1.04 金黄的鱼体上间隔排列着不同粗细的暗带。/Golden trevally
+alectis_ciliaris 丝鳍鲹 FN pair .342 pompano 1.03 鳍上几根极长的细丝顺着游动方向拖在身后。/African pompano
+alectis_indica 印度丝鳍鲹 JG pair .416 pompano 1.09 近乎菱形的银色身体，额头斜率很大。/Indian threadfish
+trachinotus_blochii 布氏鲳鲹 BM reef .441 pompano .91 身体银白，腹鳍和尾鳍泛着柔和的金黄。/Snubnose pompano
+trachinotus_falcatus 镰鲳鲹 KF pair .624 pompano .95 背鳍和臀鳍逐渐收窄成一对深色镰刀。/Permit
+selar_crumenophthalmus 大眼鲹 KP school .257 scad .96 一道窄黄带从眼后伸向尾柄。/Bigeye scad
+decapterus_macarellus 鲭圆鲹 KJ school .285 scad .91 蓝色背侧和闪银色的腹部之间有一道细线。/Mackerel scad
+naucrates_ductor 舟鲹 FG reef .346 scad 1.06 数数看，浅色身上有几条蓝黑色横带。/Pilotfish
+amblyeleotris_randalli 兰氏钝塘鳢 BM hover .098 goby 1.09 第一背鳍上有一枚眼斑，体侧有橙色斜带。/Randall's prawn goby
+amblyeleotris_wheeleri 惠氏钝塘鳢 BQ hover .091 goby 1.06 红褐色宽带之间的浅色区域点缀着蓝斑。/Wheeler's shrimp goby
+cryptocentrus_cinctus 黄虾虎 BM hover .103 goby 1.14 通体柠黄，眼睛和鳃盖周围散布淡蓝小点。/Yellow watchman goby
+valenciennea_puellaris 橙点钝口鱼 BQ pair .151 sleeper 1.02 乳白色侧身上有两列橙黄色斑点。/Orange-spotted sleeper goby
+valenciennea_strigata 金头钝口鱼 BM pair .158 sleeper 1.04 从金黄的眼后追踪那条发亮的蓝线。/Blueband goby
+gobiodon_okinawae 冲绳珊瑚虾虎 QA home .041 coral_goby 1.06 形体小巧而且通体鲜黄，适合在枝状珊瑚间寻找。/Yellow clown goby
+gobiodon_histrio 小丑珊瑚虾虎 QM home .038 coral_goby 1.08 青绿色身体上有弯曲的橙红细纹。/Broad-barred coral goby
+elacatinus_oceanops 霓虹清洁虾虎 NR hover .046 goby .86 从吻部开始的亮蓝色线条一直延伸到尾鳍。/Neon goby
+stonogobiops_yasha 夜叉虾虎 BN hover .052 goby .89 第一背鳍高而细，吻部红纹鲜明。/Yasha goby
+amblygobius_phalaena 横带钝虾虎 BQ pair .139 sleeper 1.11 尾部黑点和躯干上的多道横带很醒目。/Banded sleeper goby
+nemateleotris_decora 紫火箭鱼 CN hover .084 dart 1.04 清淡的紫红色从身体后部向前晕开。/Elegant firefish
+nemateleotris_helfrichi 赫氏火箭鱼 CQ hover .066 dart .96 黄色额头、紫色面颊和一面细长的前背鳍。/Helfrich's dartfish
+ptereleotris_evides 黑鳍塘鳢 NQ pair .121 dart .98 浅色前半身在尾端变暗，尾鳍有两个尖角。/Blackfin dartfish
+ptereleotris_heteroptera 蓝带塘鳢 MN reef .114 dart 1.06 蓝色体侧在微光里透着一抹青绿。/Blue gudgeon
+ptereleotris_zebra 斑马塘鳢 QN reef .104 dart .97 青蓝色鱼体上有许多纤细的红色横纹。/Zebra dartfish
+ptereleotris_hanae 丝尾塘鳢 NM pair .119 dart .93 长长的叉状尾丝会随着转身轻轻摆动。/Hanae's dartfish
+platax_pinnatus 尖翅燕鱼 DR pair .274 bat 1.04 黑色的高大轮廓外是一条鲜橙色细边，采用幼鱼色。/Pinnate batfish
+platax_orbicularis 圆眼燕鱼 MR reef .361 bat .92 从侧面看像一枚圆盘，眼前黑带垂向腹鳍。/Orbicular batfish
+platax_batavianus 斑点燕鱼 CN pair .377 bat .97 银色侧面散布细点，黑色带纹向下延伸。/Humpback batfish
+platax_boersii 布氏燕鱼 FN pair .348 bat 1.01 深色竖带之间闪着银白，鳍缘泛黄。/Golden spadefish
+chaetodipterus_faber 大西洋白鲳 DR reef .386 spade 1.06 多道黑带穿过身体，背鳍轮廓呈尖角。/Atlantic spadefish
+ephippus_orbis 圆白鲳 GM reef .218 spade .93 银灰色的圆盘轮廓，背鳍前端呈钝角。/Orbfish
+plectorhinchus_lineatus 斜纹胡椒鲷 CG pair .471 lip .98 背侧斜纹和鲜黄色鳍面上的黑点形成对比。/Diagonal-banded sweetlips
+plectorhinchus_vittatus 条纹胡椒鲷 MN reef .422 lip 1.02 从嘴角延伸到尾部的深色条纹与黄鳍相接。/Oriental sweetlips
+plectorhinchus_chaetodonoides 花尾胡椒鲷 BC pair .322 lip 1.03 深褐色底上的大块白斑采用幼鱼色。/Harlequin sweetlips
+plectorhinchus_gaterinus 黑斑胡椒鲷 RN pair .388 lip .96 身上和金黄色的鳍上密布圆形暗斑。/Blackspotted sweetlips
+plectorhinchus_cinctus 横带胡椒鲷 DE reef .494 lip 1.08 数道深色宽带环绕浅灰色身体。/Crescent sweetlips
+plectorhinchus_picus 花斑胡椒鲷 DN pair .521 lip 1.11 体侧的褐色斑点在唇边逐渐变小。/Painted sweetlips
+haemulon_flavolineatum 黄线石鲈 NM school .204 grunt .97 一列金黄细纹在背部弯折，腹部的条纹更平直。/French grunt
+haemulon_sciurus 蓝纹石鲈 DG reef .276 grunt .96 金黄色身体上有几道醒目的蓝色纵纹。/Bluestriped grunt
+anisotremus_virginicus 猪口石鲈 BR reef .283 grunt 1.08 两道粗黑带穿过金黄的头部和胸鳍根部。/Porkfish
+anisotremus_surinamensis 黑石鲈 DR pair .357 grunt 1.11 暗色下半身和厚唇很醒目，鳍缘有一圈浅色。/Black margate
